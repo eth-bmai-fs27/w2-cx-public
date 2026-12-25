@@ -7,9 +7,11 @@ Weekend 2 of CAS BMAI FS27, coding exercises: 26 and 27 February 2027, HG D 7.1,
   `w2-cx-private/CLAUDE.md`.
 - Every notebook here is a byte-for-byte copy of its master in a private repository, `w2-cx-private` unless said
   otherwise; after a change of the master it is copied again.
-- `meeting/`, `shell-game/` and `weather-robot/`: an exercise and its solution each, copies from the private
-  `w2-lecture-material`, `meeting/notebook/`, `shell-game/notebook/` and `training-llms/notebook/`, made by
-  `BMAI-PAGE/scripts/copy-materials.sh`. The exercises need only PyTorch and matplotlib, which Colab has.
+- `meeting/`, `shell-game/`, `titanic/` and `weather-robot/`: an exercise and its solution each, copies from the private
+  `w2-lecture-material`, `meeting/notebook/`, `shell-game/notebook/`, `titanic-embeddings/notebook/` and
+  `training-llms/notebook/`, made by `BMAI-PAGE/scripts/copy-materials.sh`. The exercises need only PyTorch, matplotlib
+  and, for the Titanic, pandas, which Colab has.
+- `titanic/titanic.csv`: the passenger list; the notebook loads it from this repository.
 - Exercises and their solutions lie side by side; `SOLUTIONS.md` lists both with their Colab addresses. The course
   website links the exercises, never a solution.
 

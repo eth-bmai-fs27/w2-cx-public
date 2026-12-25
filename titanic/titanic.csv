@@ -1,0 +1,1310 @@
+name,title,class,port,deck,sex,age,relatives,price,survived
+"Allen, Miss. Elisabeth Walton",Miss,1st class,Southampton,deck B,female,29.0,0,211.34,1
+"Allison, Master. Hudson Trevor",Master,1st class,Southampton,deck C,male,0.92,3,151.55,1
+"Allison, Miss. Helen Loraine",Miss,1st class,Southampton,deck C,female,2.0,3,151.55,0
+"Allison, Mr. Hudson Joshua Creighton",Mr,1st class,Southampton,deck C,male,30.0,3,151.55,0
+"Allison, Mrs. Hudson J C (Bessie Waldo Daniels)",Mrs,1st class,Southampton,deck C,female,25.0,3,151.55,0
+"Anderson, Mr. Harry",Mr,1st class,Southampton,deck E,male,48.0,0,26.55,1
+"Andrews, Miss. Kornelia Theodosia",Miss,1st class,Southampton,deck D,female,63.0,1,77.96,1
+"Andrews, Mr. Thomas Jr",Mr,1st class,Southampton,deck A,male,39.0,0,0.0,0
+"Appleton, Mrs. Edward Dale (Charlotte Lamson)",Mrs,1st class,Southampton,deck C,female,53.0,2,51.48,1
+"Artagaveytia, Mr. Ramon",Mr,1st class,Cherbourg,no deck,male,71.0,0,49.5,0
+"Astor, Col. John Jacob",other,1st class,Cherbourg,deck C,male,47.0,1,227.52,0
+"Astor, Mrs. John Jacob (Madeleine Talmadge Force)",Mrs,1st class,Cherbourg,deck C,female,18.0,1,227.52,1
+"Aubart, Mme. Leontine Pauline",other,1st class,Cherbourg,deck B,female,24.0,0,69.3,1
+"Barber, Miss. Ellen 'Nellie'",Miss,1st class,Southampton,no deck,female,26.0,0,78.85,1
+"Barkworth, Mr. Algernon Henry Wilson",Mr,1st class,Southampton,deck A,male,80.0,0,30.0,1
+"Baumann, Mr. John D",Mr,1st class,Southampton,no deck,male,28.0,0,25.92,0
+"Baxter, Mr. Quigg Edmond",Mr,1st class,Cherbourg,deck B,male,24.0,1,247.52,0
+"Baxter, Mrs. James (Helene DeLaudeniere Chaput)",Mrs,1st class,Cherbourg,deck B,female,50.0,1,247.52,1
+"Bazzani, Miss. Albina",Miss,1st class,Cherbourg,deck D,female,32.0,0,76.29,1
+"Beattie, Mr. Thomson",Mr,1st class,Cherbourg,deck C,male,36.0,0,75.24,0
+"Beckwith, Mr. Richard Leonard",Mr,1st class,Southampton,deck D,male,37.0,2,52.55,1
+"Beckwith, Mrs. Richard Leonard (Sallie Monypeny)",Mrs,1st class,Southampton,deck D,female,47.0,2,52.55,1
+"Behr, Mr. Karl Howell",Mr,1st class,Cherbourg,deck C,male,26.0,0,30.0,1
+"Bidois, Miss. Rosalie",Miss,1st class,Cherbourg,no deck,female,42.0,0,227.52,1
+"Bird, Miss. Ellen",Miss,1st class,Southampton,deck C,female,29.0,0,221.78,1
+"Birnbaum, Mr. Jakob",Mr,1st class,Cherbourg,no deck,male,25.0,0,26.0,0
+"Bishop, Mr. Dickinson H",Mr,1st class,Cherbourg,deck B,male,25.0,1,91.08,1
+"Bishop, Mrs. Dickinson H (Helen Walton)",Mrs,1st class,Cherbourg,deck B,female,19.0,1,91.08,1
+"Bissette, Miss. Amelia",Miss,1st class,Southampton,deck C,female,35.0,0,135.63,1
+"Bjornstrom-Steffansson, Mr. Mauritz Hakan",Mr,1st class,Southampton,deck C,male,28.0,0,26.55,1
+"Blackwell, Mr. Stephen Weart",Mr,1st class,Southampton,no deck,male,45.0,0,35.5,0
+"Blank, Mr. Henry",Mr,1st class,Cherbourg,deck A,male,40.0,0,31.0,1
+"Bonnell, Miss. Caroline",Miss,1st class,Southampton,deck C,female,30.0,0,164.87,1
+"Bonnell, Miss. Elizabeth",Miss,1st class,Southampton,deck C,female,58.0,0,26.55,1
+"Borebank, Mr. John James",Mr,1st class,Southampton,deck D,male,42.0,0,26.55,0
+"Bowen, Miss. Grace Scott",Miss,1st class,Cherbourg,no deck,female,45.0,0,262.38,1
+"Bowerman, Miss. Elsie Edith",Miss,1st class,Southampton,deck E,female,22.0,1,55.0,1
+"Bradley, Mr. George ('George Arthur Brayton')",Mr,1st class,Southampton,no deck,male,28.0,0,26.55,1
+"Brady, Mr. John Bertram",Mr,1st class,Southampton,deck A,male,41.0,0,30.5,0
+"Brandeis, Mr. Emil",Mr,1st class,Cherbourg,deck B,male,48.0,0,50.5,0
+"Brewe, Dr. Arthur Jackson",Dr,1st class,Cherbourg,no deck,male,28.0,0,39.6,0
+"Brown, Mrs. James Joseph (Margaret Tobin)",Mrs,1st class,Cherbourg,deck B,female,44.0,0,27.72,1
+"Brown, Mrs. John Murray (Caroline Lane Lamson)",Mrs,1st class,Southampton,deck C,female,59.0,2,51.48,1
+"Bucknell, Mrs. William Robert (Emma Eliza Ward)",Mrs,1st class,Cherbourg,deck D,female,60.0,0,76.29,1
+"Burns, Miss. Elizabeth Margaret",Miss,1st class,Cherbourg,deck E,female,41.0,0,134.5,1
+"Butt, Major. Archibald Willingham",other,1st class,Southampton,deck B,male,45.0,0,26.55,0
+"Cairns, Mr. Alexander",Mr,1st class,Southampton,no deck,male,28.0,0,31.0,0
+"Calderhead, Mr. Edward Pennington",Mr,1st class,Southampton,deck E,male,42.0,0,26.29,1
+"Candee, Mrs. Edward (Helen Churchill Hungerford)",Mrs,1st class,Cherbourg,no deck,female,53.0,0,27.45,1
+"Cardeza, Mr. Thomas Drake Martinez",Mr,1st class,Cherbourg,deck B,male,36.0,1,512.33,1
+"Cardeza, Mrs. James Warburton Martinez (Charlotte Wardle Drake)",Mrs,1st class,Cherbourg,deck B,female,58.0,1,512.33,1
+"Carlsson, Mr. Frans Olof",Mr,1st class,Southampton,deck B,male,33.0,0,5.0,0
+"Carrau, Mr. Francisco M",Mr,1st class,Southampton,no deck,male,28.0,0,47.1,0
+"Carrau, Mr. Jose Pedro",Mr,1st class,Southampton,no deck,male,17.0,0,47.1,0
+"Carter, Master. William Thornton II",Master,1st class,Southampton,deck B,male,11.0,3,120.0,1
+"Carter, Miss. Lucile Polk",Miss,1st class,Southampton,deck B,female,14.0,3,120.0,1
+"Carter, Mr. William Ernest",Mr,1st class,Southampton,deck B,male,36.0,3,120.0,1
+"Carter, Mrs. William Ernest (Lucile Polk)",Mrs,1st class,Southampton,deck B,female,36.0,3,120.0,1
+"Case, Mr. Howard Brown",Mr,1st class,Southampton,no deck,male,49.0,0,26.0,0
+"Cassebeer, Mrs. Henry Arthur Jr (Eleanor Genevieve Fosdick)",Mrs,1st class,Cherbourg,no deck,female,28.0,0,27.72,1
+"Cavendish, Mr. Tyrell William",Mr,1st class,Southampton,deck C,male,36.0,1,78.85,0
+"Cavendish, Mrs. Tyrell William (Julia Florence Siegel)",Mrs,1st class,Southampton,deck C,female,76.0,1,78.85,1
+"Chaffee, Mr. Herbert Fuller",Mr,1st class,Southampton,deck E,male,46.0,1,61.18,0
+"Chaffee, Mrs. Herbert Fuller (Carrie Constance Toogood)",Mrs,1st class,Southampton,deck E,female,47.0,1,61.18,1
+"Chambers, Mr. Norman Campbell",Mr,1st class,Southampton,deck E,male,27.0,1,53.1,1
+"Chambers, Mrs. Norman Campbell (Bertha Griggs)",Mrs,1st class,Southampton,deck E,female,33.0,1,53.1,1
+"Chaudanson, Miss. Victorine",Miss,1st class,Cherbourg,deck B,female,36.0,0,262.38,1
+"Cherry, Miss. Gladys",Miss,1st class,Southampton,deck B,female,30.0,0,86.5,1
+"Chevre, Mr. Paul Romaine",Mr,1st class,Cherbourg,deck A,male,45.0,0,29.7,1
+"Chibnall, Mrs. (Edith Martha Bowerman)",Mrs,1st class,Southampton,deck E,female,28.0,1,55.0,1
+"Chisholm, Mr. Roderick Robert Crispin",Mr,1st class,Southampton,no deck,male,28.0,0,0.0,0
+"Clark, Mr. Walter Miller",Mr,1st class,Cherbourg,deck C,male,27.0,1,136.78,0
+"Clark, Mrs. Walter Miller (Virginia McDowell)",Mrs,1st class,Cherbourg,deck C,female,26.0,1,136.78,1
+"Cleaver, Miss. Alice",Miss,1st class,Southampton,no deck,female,22.0,0,151.55,1
+"Clifford, Mr. George Quincy",Mr,1st class,Southampton,deck A,male,28.0,0,52.0,0
+"Colley, Mr. Edward Pomeroy",Mr,1st class,Southampton,deck E,male,47.0,0,25.59,0
+"Compton, Miss. Sara Rebecca",Miss,1st class,Cherbourg,deck E,female,39.0,2,83.16,1
+"Compton, Mr. Alexander Taylor Jr",Mr,1st class,Cherbourg,deck E,male,37.0,2,83.16,0
+"Compton, Mrs. Alexander Taylor (Mary Eliza Ingersoll)",Mrs,1st class,Cherbourg,deck E,female,64.0,2,83.16,1
+"Cornell, Mrs. Robert Clifford (Malvina Helen Lamson)",Mrs,1st class,Southampton,deck C,female,55.0,2,25.7,1
+"Crafton, Mr. John Bertram",Mr,1st class,Southampton,no deck,male,28.0,0,26.55,0
+"Crosby, Capt. Edward Gifford",other,1st class,Southampton,deck B,male,70.0,2,71.0,0
+"Crosby, Miss. Harriet R",Miss,1st class,Southampton,deck B,female,36.0,2,71.0,1
+"Crosby, Mrs. Edward Gifford (Catherine Elizabeth Halstead)",Mrs,1st class,Southampton,deck B,female,64.0,2,26.55,1
+"Cumings, Mr. John Bradley",Mr,1st class,Cherbourg,deck C,male,39.0,1,71.28,0
+"Cumings, Mrs. John Bradley (Florence Briggs Thayer)",Mrs,1st class,Cherbourg,deck C,female,38.0,1,71.28,1
+"Daly, Mr. Peter Denis",Mr,1st class,Southampton,deck E,male,51.0,0,26.55,1
+"Daniel, Mr. Robert Williams",Mr,1st class,Southampton,no deck,male,27.0,0,30.5,1
+"Daniels, Miss. Sarah",Miss,1st class,Southampton,no deck,female,33.0,0,151.55,1
+"Davidson, Mr. Thornton",Mr,1st class,Southampton,deck B,male,31.0,1,52.0,0
+"Davidson, Mrs. Thornton (Orian Hays)",Mrs,1st class,Southampton,deck B,female,27.0,3,52.0,1
+"Dick, Mr. Albert Adrian",Mr,1st class,Southampton,deck B,male,31.0,1,57.0,1
+"Dick, Mrs. Albert Adrian (Vera Gillespie)",Mrs,1st class,Southampton,deck B,female,17.0,1,57.0,1
+"Dodge, Dr. Washington",Dr,1st class,Southampton,deck A,male,53.0,2,81.86,1
+"Dodge, Master. Washington",Master,1st class,Southampton,deck A,male,4.0,2,81.86,1
+"Dodge, Mrs. Washington (Ruth Vidaver)",Mrs,1st class,Southampton,deck A,female,54.0,2,81.86,1
+"Douglas, Mr. Walter Donald",Mr,1st class,Cherbourg,deck C,male,50.0,1,106.42,0
+"Douglas, Mrs. Frederick Charles (Mary Helene Baxter)",Mrs,1st class,Cherbourg,deck B,female,27.0,2,247.52,1
+"Douglas, Mrs. Walter Donald (Mahala Dutton)",Mrs,1st class,Cherbourg,deck C,female,48.0,1,106.42,1
+"Duff Gordon, Lady. (Lucille Christiana Sutherland) ('Mrs Morgan')",other,1st class,Cherbourg,deck A,female,48.0,1,39.6,1
+"Duff Gordon, Sir. Cosmo Edmund ('Mr Morgan')",other,1st class,Cherbourg,deck A,male,49.0,1,56.93,1
+"Dulles, Mr. William Crothers",Mr,1st class,Cherbourg,deck A,male,39.0,0,29.7,0
+"Earnshaw, Mrs. Boulton (Olive Potter)",Mrs,1st class,Cherbourg,deck C,female,23.0,1,83.16,1
+"Endres, Miss. Caroline Louise",Miss,1st class,Cherbourg,deck C,female,38.0,0,227.52,1
+"Eustis, Miss. Elizabeth Mussey",Miss,1st class,Cherbourg,deck D,female,54.0,1,78.27,1
+"Evans, Miss. Edith Corse",Miss,1st class,Cherbourg,deck A,female,36.0,0,31.68,0
+"Farthing, Mr. John",Mr,1st class,Southampton,deck C,male,28.0,0,221.78,0
+"Flegenheim, Mrs. Alfred (Antoinette)",Mrs,1st class,Southampton,no deck,female,28.0,0,31.68,1
+"Fleming, Miss. Margaret",Miss,1st class,Cherbourg,no deck,female,28.0,0,110.88,1
+"Flynn, Mr. John Irwin ('Irving')",Mr,1st class,Southampton,deck E,male,36.0,0,26.39,1
+"Foreman, Mr. Benjamin Laventall",Mr,1st class,Cherbourg,deck C,male,30.0,0,27.75,0
+"Fortune, Miss. Alice Elizabeth",Miss,1st class,Southampton,deck C,female,24.0,5,263.0,1
+"Fortune, Miss. Ethel Flora",Miss,1st class,Southampton,deck C,female,28.0,5,263.0,1
+"Fortune, Miss. Mabel Helen",Miss,1st class,Southampton,deck C,female,23.0,5,263.0,1
+"Fortune, Mr. Charles Alexander",Mr,1st class,Southampton,deck C,male,19.0,5,263.0,0
+"Fortune, Mr. Mark",Mr,1st class,Southampton,deck C,male,64.0,5,263.0,0
+"Fortune, Mrs. Mark (Mary McDougald)",Mrs,1st class,Southampton,deck C,female,60.0,5,263.0,1
+"Francatelli, Miss. Laura Mabel",Miss,1st class,Cherbourg,deck E,female,30.0,0,56.93,1
+"Franklin, Mr. Thomas Parham",Mr,1st class,Southampton,deck D,male,28.0,0,26.55,0
+"Frauenthal, Dr. Henry William",Dr,1st class,Southampton,no deck,male,50.0,2,133.65,1
+"Frauenthal, Mr. Isaac Gerald",Mr,1st class,Cherbourg,deck D,male,43.0,1,27.72,1
+"Frauenthal, Mrs. Henry William (Clara Heinsheimer)",Mrs,1st class,Southampton,no deck,female,28.0,1,133.65,1
+"Frolicher, Miss. Hedwig Margaritha",Miss,1st class,Cherbourg,deck B,female,22.0,2,49.5,1
+"Frolicher-Stehli, Mr. Maxmillian",Mr,1st class,Cherbourg,deck B,male,60.0,2,79.2,1
+"Frolicher-Stehli, Mrs. Maxmillian (Margaretha Emerentia Stehli)",Mrs,1st class,Cherbourg,deck B,female,48.0,2,79.2,1
+"Fry, Mr. Richard",Mr,1st class,Southampton,deck B,male,28.0,0,0.0,0
+"Futrelle, Mr. Jacques Heath",Mr,1st class,Southampton,deck C,male,37.0,1,53.1,0
+"Futrelle, Mrs. Jacques Heath (Lily May Peel)",Mrs,1st class,Southampton,deck C,female,35.0,1,53.1,1
+"Gee, Mr. Arthur H",Mr,1st class,Southampton,deck E,male,47.0,0,38.5,0
+"Geiger, Miss. Amalie",Miss,1st class,Cherbourg,deck C,female,35.0,0,211.5,1
+"Gibson, Miss. Dorothy Winifred",Miss,1st class,Cherbourg,no deck,female,22.0,1,59.4,1
+"Gibson, Mrs. Leonard (Pauline C Boeson)",Mrs,1st class,Cherbourg,no deck,female,45.0,1,59.4,1
+"Giglio, Mr. Victor",Mr,1st class,Cherbourg,deck B,male,24.0,0,79.2,0
+"Goldenberg, Mr. Samuel L",Mr,1st class,Cherbourg,deck C,male,49.0,1,89.1,1
+"Goldenberg, Mrs. Samuel L (Edwiga Grabowska)",Mrs,1st class,Cherbourg,deck C,female,28.0,1,89.1,1
+"Goldschmidt, Mr. George B",Mr,1st class,Cherbourg,deck A,male,71.0,0,34.65,0
+"Gracie, Col. Archibald IV",other,1st class,Cherbourg,deck C,male,53.0,0,28.5,1
+"Graham, Miss. Margaret Edith",Miss,1st class,Southampton,deck B,female,19.0,0,30.0,1
+"Graham, Mr. George Edward",Mr,1st class,Southampton,deck C,male,38.0,1,153.46,0
+"Graham, Mrs. William Thompson (Edith Junkins)",Mrs,1st class,Southampton,deck C,female,58.0,1,153.46,1
+"Greenfield, Mr. William Bertram",Mr,1st class,Cherbourg,deck D,male,23.0,1,63.36,1
+"Greenfield, Mrs. Leo David (Blanche Strouse)",Mrs,1st class,Cherbourg,deck D,female,45.0,1,63.36,1
+"Guggenheim, Mr. Benjamin",Mr,1st class,Cherbourg,deck B,male,46.0,0,79.2,0
+"Harder, Mr. George Achilles",Mr,1st class,Cherbourg,deck E,male,25.0,1,55.44,1
+"Harder, Mrs. George Achilles (Dorothy Annan)",Mrs,1st class,Cherbourg,deck E,female,25.0,1,55.44,1
+"Harper, Mr. Henry Sleeper",Mr,1st class,Cherbourg,deck D,male,48.0,1,76.73,1
+"Harper, Mrs. Henry Sleeper (Myna Haxtun)",Mrs,1st class,Cherbourg,deck D,female,49.0,1,76.73,1
+"Harrington, Mr. Charles H",Mr,1st class,Southampton,no deck,male,28.0,0,42.4,0
+"Harris, Mr. Henry Birkhardt",Mr,1st class,Southampton,deck C,male,45.0,1,83.48,0
+"Harris, Mrs. Henry Birkhardt (Irene Wallach)",Mrs,1st class,Southampton,deck C,female,35.0,1,83.48,1
+"Harrison, Mr. William",Mr,1st class,Southampton,deck B,male,40.0,0,0.0,0
+"Hassab, Mr. Hammad",Mr,1st class,Cherbourg,deck D,male,27.0,0,76.73,1
+"Hawksford, Mr. Walter James",Mr,1st class,Southampton,deck D,male,28.0,0,30.0,1
+"Hays, Miss. Margaret Bechstein",Miss,1st class,Cherbourg,deck C,female,24.0,0,83.16,1
+"Hays, Mr. Charles Melville",Mr,1st class,Southampton,deck B,male,55.0,2,93.5,0
+"Hays, Mrs. Charles Melville (Clara Jennings Gregg)",Mrs,1st class,Southampton,deck B,female,52.0,2,93.5,1
+"Head, Mr. Christopher",Mr,1st class,Southampton,deck B,male,42.0,0,42.5,0
+"Hilliard, Mr. Herbert Henry",Mr,1st class,Southampton,deck E,male,28.0,0,51.86,0
+"Hipkins, Mr. William Edward",Mr,1st class,Southampton,deck C,male,55.0,0,50.0,0
+"Hippach, Miss. Jean Gertrude",Miss,1st class,Cherbourg,deck B,female,16.0,1,57.98,1
+"Hippach, Mrs. Louis Albert (Ida Sophia Fischer)",Mrs,1st class,Cherbourg,deck B,female,44.0,1,57.98,1
+"Hogeboom, Mrs. John C (Anna Andrews)",Mrs,1st class,Southampton,deck D,female,51.0,1,77.96,1
+"Holverson, Mr. Alexander Oskar",Mr,1st class,Southampton,no deck,male,42.0,1,52.0,0
+"Holverson, Mrs. Alexander Oskar (Mary Aline Towner)",Mrs,1st class,Southampton,no deck,female,35.0,1,52.0,1
+"Homer, Mr. Harry ('Mr E Haven')",Mr,1st class,Cherbourg,no deck,male,35.0,0,26.55,1
+"Hoyt, Mr. Frederick Maxfield",Mr,1st class,Southampton,deck C,male,38.0,1,90.0,1
+"Hoyt, Mr. William Fisher",Mr,1st class,Cherbourg,no deck,male,28.0,0,30.7,0
+"Hoyt, Mrs. Frederick Maxfield (Jane Anne Forby)",Mrs,1st class,Southampton,deck C,female,35.0,1,90.0,1
+"Icard, Miss. Amelie",Miss,1st class,Southampton,deck B,female,38.0,0,80.0,1
+"Isham, Miss. Ann Elizabeth",Miss,1st class,Cherbourg,deck C,female,50.0,0,28.71,0
+"Ismay, Mr. Joseph Bruce",Mr,1st class,Southampton,deck B,male,49.0,0,0.0,1
+"Jones, Mr. Charles Cresson",Mr,1st class,Southampton,no deck,male,46.0,0,26.0,0
+"Julian, Mr. Henry Forbes",Mr,1st class,Southampton,deck E,male,50.0,0,26.0,0
+"Keeping, Mr. Edwin",Mr,1st class,Cherbourg,deck C,male,32.5,0,211.5,0
+"Kent, Mr. Edward Austin",Mr,1st class,Cherbourg,deck B,male,58.0,0,29.7,0
+"Kenyon, Mr. Frederick R",Mr,1st class,Southampton,deck D,male,41.0,1,51.86,0
+"Kenyon, Mrs. Frederick R (Marion)",Mrs,1st class,Southampton,deck D,female,28.0,1,51.86,1
+"Kimball, Mr. Edwin Nelson Jr",Mr,1st class,Southampton,deck D,male,42.0,1,52.55,1
+"Kimball, Mrs. Edwin Nelson Jr (Gertrude Parsons)",Mrs,1st class,Southampton,deck D,female,45.0,1,52.55,1
+"Klaber, Mr. Herman",Mr,1st class,Southampton,deck C,male,28.0,0,26.55,0
+"Kreuchen, Miss. Emilie",Miss,1st class,Southampton,no deck,female,39.0,0,211.34,1
+"Leader, Dr. Alice (Farnham)",Dr,1st class,Southampton,deck D,female,49.0,0,25.93,1
+"LeRoy, Miss. Bertha",Miss,1st class,Cherbourg,no deck,female,30.0,0,106.42,1
+"Lesurer, Mr. Gustave J",Mr,1st class,Cherbourg,deck B,male,35.0,0,512.33,1
+"Lewy, Mr. Ervin G",Mr,1st class,Cherbourg,no deck,male,28.0,0,27.72,0
+"Lindeberg-Lind, Mr. Erik Gustaf ('Mr Edward Lingrey')",Mr,1st class,Southampton,no deck,male,42.0,0,26.55,0
+"Lindstrom, Mrs. Carl Johan (Sigrid Posse)",Mrs,1st class,Cherbourg,no deck,female,55.0,0,27.72,1
+"Lines, Miss. Mary Conover",Miss,1st class,Southampton,deck D,female,16.0,1,39.4,1
+"Lines, Mrs. Ernest H (Elizabeth Lindsey James)",Mrs,1st class,Southampton,deck D,female,51.0,1,39.4,1
+"Long, Mr. Milton Clyde",Mr,1st class,Southampton,deck D,male,29.0,0,30.0,0
+"Longley, Miss. Gretchen Fiske",Miss,1st class,Southampton,deck D,female,21.0,0,77.96,1
+"Loring, Mr. Joseph Holland",Mr,1st class,Southampton,no deck,male,30.0,0,45.5,0
+"Lurette, Miss. Elise",Miss,1st class,Cherbourg,deck B,female,58.0,0,146.52,1
+"Madill, Miss. Georgette Alexandra",Miss,1st class,Southampton,deck B,female,15.0,1,211.34,1
+"Maguire, Mr. John Edward",Mr,1st class,Southampton,deck C,male,30.0,0,26.0,0
+"Maioni, Miss. Roberta",Miss,1st class,Southampton,deck B,female,16.0,0,86.5,1
+"Marechal, Mr. Pierre",Mr,1st class,Cherbourg,deck C,male,28.0,0,29.7,1
+"Marvin, Mr. Daniel Warner",Mr,1st class,Southampton,deck D,male,19.0,1,53.1,0
+"Marvin, Mrs. Daniel Warner (Mary Graham Carmichael Farquarson)",Mrs,1st class,Southampton,deck D,female,18.0,1,53.1,1
+"Mayne, Mlle. Berthe Antonine ('Mrs de Villiers')",other,1st class,Cherbourg,deck C,female,24.0,0,49.5,1
+"McCaffry, Mr. Thomas Francis",Mr,1st class,Cherbourg,deck C,male,46.0,0,75.24,0
+"McCarthy, Mr. Timothy J",Mr,1st class,Southampton,deck E,male,54.0,0,51.86,0
+"McGough, Mr. James Robert",Mr,1st class,Southampton,deck E,male,36.0,0,26.29,1
+"Meyer, Mr. Edgar Joseph",Mr,1st class,Cherbourg,no deck,male,28.0,1,82.17,0
+"Meyer, Mrs. Edgar Joseph (Leila Saks)",Mrs,1st class,Cherbourg,no deck,female,28.0,1,82.17,1
+"Millet, Mr. Francis Davis",Mr,1st class,Southampton,deck E,male,65.0,0,26.55,0
+"Minahan, Dr. William Edward",Dr,1st class,Queenstown,deck C,male,44.0,2,90.0,0
+"Minahan, Miss. Daisy E",Miss,1st class,Queenstown,deck C,female,33.0,1,90.0,1
+"Minahan, Mrs. William Edward (Lillian E Thorpe)",Mrs,1st class,Queenstown,deck C,female,37.0,1,90.0,1
+"Mock, Mr. Philipp Edmund",Mr,1st class,Cherbourg,deck C,male,30.0,1,57.75,1
+"Molson, Mr. Harry Markland",Mr,1st class,Southampton,deck C,male,55.0,0,30.5,0
+"Moore, Mr. Clarence Bloomfield",Mr,1st class,Southampton,no deck,male,47.0,0,42.4,0
+"Natsch, Mr. Charles H",Mr,1st class,Cherbourg,deck C,male,37.0,1,29.7,0
+"Newell, Miss. Madeleine",Miss,1st class,Cherbourg,deck D,female,31.0,1,113.28,1
+"Newell, Miss. Marjorie",Miss,1st class,Cherbourg,deck D,female,23.0,1,113.28,1
+"Newell, Mr. Arthur Webster",Mr,1st class,Cherbourg,deck D,male,58.0,2,113.28,0
+"Newsom, Miss. Helen Monypeny",Miss,1st class,Southampton,deck D,female,19.0,2,26.28,1
+"Nicholson, Mr. Arthur Ernest",Mr,1st class,Southampton,no deck,male,64.0,0,26.0,0
+"Oliva y Ocana, Dona. Fermina",other,1st class,Cherbourg,deck C,female,39.0,0,108.9,1
+"Omont, Mr. Alfred Fernand",Mr,1st class,Cherbourg,no deck,male,28.0,0,25.74,1
+"Ostby, Miss. Helene Ragnhild",Miss,1st class,Cherbourg,deck B,female,22.0,1,61.98,1
+"Ostby, Mr. Engelhart Cornelius",Mr,1st class,Cherbourg,deck B,male,65.0,1,61.98,0
+"Ovies y Rodriguez, Mr. Servando",Mr,1st class,Cherbourg,deck D,male,28.5,0,27.72,0
+"Parr, Mr. William Henry Marsh",Mr,1st class,Southampton,no deck,male,28.0,0,0.0,0
+"Partner, Mr. Austen",Mr,1st class,Southampton,deck C,male,45.5,0,28.5,0
+"Payne, Mr. Vivian Ponsonby",Mr,1st class,Southampton,deck B,male,23.0,0,93.5,0
+"Pears, Mr. Thomas Clinton",Mr,1st class,Southampton,deck C,male,29.0,1,66.6,0
+"Pears, Mrs. Thomas (Edith Wearne)",Mrs,1st class,Southampton,deck C,female,22.0,1,66.6,1
+"Penasco y Castellana, Mr. Victor de Satode",Mr,1st class,Cherbourg,deck C,male,18.0,1,108.9,0
+"Penasco y Castellana, Mrs. Victor de Satode (Maria Josefa Perez de Soto y Vallejo)",Mrs,1st class,Cherbourg,deck C,female,17.0,1,108.9,1
+"Perreault, Miss. Anne",Miss,1st class,Southampton,deck B,female,30.0,0,93.5,1
+"Peuchen, Major. Arthur Godfrey",other,1st class,Southampton,deck C,male,52.0,0,30.5,1
+"Porter, Mr. Walter Chamberlain",Mr,1st class,Southampton,deck C,male,47.0,0,52.0,0
+"Potter, Mrs. Thomas Jr (Lily Alexenia Wilson)",Mrs,1st class,Cherbourg,deck C,female,56.0,1,83.16,1
+"Reuchlin, Jonkheer. John George",other,1st class,Southampton,no deck,male,38.0,0,0.0,0
+"Rheims, Mr. George Alexander Lucien",Mr,1st class,Southampton,no deck,male,28.0,0,39.6,1
+"Ringhini, Mr. Sante",Mr,1st class,Cherbourg,no deck,male,22.0,0,135.63,0
+"Robbins, Mr. Victor",Mr,1st class,Cherbourg,no deck,male,28.0,0,227.52,0
+"Robert, Mrs. Edward Scott (Elisabeth Walton McMillan)",Mrs,1st class,Southampton,deck B,female,43.0,1,211.34,1
+"Roebling, Mr. Washington Augustus II",Mr,1st class,Southampton,deck A,male,31.0,0,50.5,0
+"Romaine, Mr. Charles Hallace ('Mr C Rolmane')",Mr,1st class,Southampton,no deck,male,45.0,0,26.55,1
+"Rood, Mr. Hugh Roscoe",Mr,1st class,Southampton,deck A,male,28.0,0,50.0,0
+"Rosenbaum, Miss. Edith Louise",Miss,1st class,Cherbourg,deck A,female,33.0,0,27.72,1
+"Rosenshine, Mr. George ('Mr George Thorne')",Mr,1st class,Cherbourg,no deck,male,46.0,0,79.2,0
+"Ross, Mr. John Hugo",Mr,1st class,Cherbourg,deck A,male,36.0,0,40.12,0
+"Rothes, the Countess. of (Lucy Noel Martha Dyer-Edwards)",other,1st class,Southampton,deck B,female,33.0,0,86.5,1
+"Rothschild, Mr. Martin",Mr,1st class,Cherbourg,no deck,male,55.0,1,59.4,0
+"Rothschild, Mrs. Martin (Elizabeth L. Barrett)",Mrs,1st class,Cherbourg,no deck,female,54.0,1,59.4,1
+"Rowe, Mr. Alfred G",Mr,1st class,Southampton,no deck,male,33.0,0,26.55,0
+"Ryerson, Master. John Borie",Master,1st class,Cherbourg,deck B,male,13.0,4,262.38,1
+"Ryerson, Miss. Emily Borie",Miss,1st class,Cherbourg,deck B,female,18.0,4,262.38,1
+"Ryerson, Miss. Susan Parker 'Suzette'",Miss,1st class,Cherbourg,deck B,female,21.0,4,262.38,1
+"Ryerson, Mr. Arthur Larned",Mr,1st class,Cherbourg,deck B,male,61.0,4,262.38,0
+"Ryerson, Mrs. Arthur Larned (Emily Maria Borie)",Mrs,1st class,Cherbourg,deck B,female,48.0,4,262.38,1
+"Saalfeld, Mr. Adolphe",Mr,1st class,Southampton,deck C,male,28.0,0,30.5,1
+"Sagesser, Mlle. Emma",other,1st class,Cherbourg,deck B,female,24.0,0,69.3,1
+"Salomon, Mr. Abraham L",Mr,1st class,Southampton,no deck,male,28.0,0,26.0,1
+"Schabert, Mrs. Paul (Emma Mock)",Mrs,1st class,Cherbourg,deck C,female,35.0,1,57.75,1
+"Serepeca, Miss. Augusta",Miss,1st class,Cherbourg,no deck,female,30.0,0,31.0,1
+"Seward, Mr. Frederic Kimber",Mr,1st class,Southampton,no deck,male,34.0,0,26.55,1
+"Shutes, Miss. Elizabeth W",Miss,1st class,Southampton,deck C,female,40.0,0,153.46,1
+"Silverthorne, Mr. Spencer Victor",Mr,1st class,Southampton,deck E,male,35.0,0,26.29,1
+"Silvey, Mr. William Baird",Mr,1st class,Southampton,deck E,male,50.0,1,55.9,0
+"Silvey, Mrs. William Baird (Alice Munger)",Mrs,1st class,Southampton,deck E,female,39.0,1,55.9,1
+"Simonius-Blumer, Col. Oberst Alfons",other,1st class,Cherbourg,deck A,male,56.0,0,35.5,1
+"Sloper, Mr. William Thompson",Mr,1st class,Southampton,deck A,male,28.0,0,35.5,1
+"Smart, Mr. John Montgomery",Mr,1st class,Southampton,no deck,male,56.0,0,26.55,0
+"Smith, Mr. James Clinch",Mr,1st class,Cherbourg,deck A,male,56.0,0,30.7,0
+"Smith, Mr. Lucien Philip",Mr,1st class,Southampton,deck C,male,24.0,1,60.0,0
+"Smith, Mr. Richard William",Mr,1st class,Southampton,deck A,male,28.0,0,26.0,0
+"Smith, Mrs. Lucien Philip (Mary Eloise Hughes)",Mrs,1st class,Southampton,deck C,female,18.0,1,60.0,1
+"Snyder, Mr. John Pillsbury",Mr,1st class,Southampton,deck B,male,24.0,1,82.27,1
+"Snyder, Mrs. John Pillsbury (Nelle Stevenson)",Mrs,1st class,Southampton,deck B,female,23.0,1,82.27,1
+"Spedden, Master. Robert Douglas",Master,1st class,Cherbourg,deck E,male,6.0,2,134.5,1
+"Spedden, Mr. Frederic Oakley",Mr,1st class,Cherbourg,deck E,male,45.0,2,134.5,1
+"Spedden, Mrs. Frederic Oakley (Margaretta Corning Stone)",Mrs,1st class,Cherbourg,deck E,female,40.0,2,134.5,1
+"Spencer, Mr. William Augustus",Mr,1st class,Cherbourg,deck B,male,57.0,1,146.52,0
+"Spencer, Mrs. William Augustus (Marie Eugenie)",Mrs,1st class,Cherbourg,deck B,female,28.0,1,146.52,1
+"Stahelin-Maeglin, Dr. Max",Dr,1st class,Cherbourg,deck B,male,32.0,0,30.5,1
+"Stead, Mr. William Thomas",Mr,1st class,Southampton,deck C,male,62.0,0,26.55,0
+"Stengel, Mr. Charles Emil Henry",Mr,1st class,Cherbourg,deck C,male,54.0,1,55.44,1
+"Stengel, Mrs. Charles Emil Henry (Annie May Morris)",Mrs,1st class,Cherbourg,deck C,female,43.0,1,55.44,1
+"Stephenson, Mrs. Walter Bertram (Martha Eustis)",Mrs,1st class,Cherbourg,deck D,female,52.0,1,78.27,1
+"Stewart, Mr. Albert A",Mr,1st class,Cherbourg,no deck,male,28.0,0,27.72,0
+"Stone, Mrs. George Nelson (Martha Evelyn)",Mrs,1st class,Southampton,deck B,female,62.0,0,80.0,1
+"Straus, Mr. Isidor",Mr,1st class,Southampton,deck C,male,67.0,1,221.78,0
+"Straus, Mrs. Isidor (Rosalie Ida Blun)",Mrs,1st class,Southampton,deck C,female,63.0,1,221.78,0
+"Sutton, Mr. Frederick",Mr,1st class,Southampton,deck D,male,61.0,0,32.32,0
+"Swift, Mrs. Frederick Joel (Margaret Welles Barron)",Mrs,1st class,Southampton,deck D,female,48.0,0,25.93,1
+"Taussig, Miss. Ruth",Miss,1st class,Southampton,deck E,female,18.0,2,79.65,1
+"Taussig, Mr. Emil",Mr,1st class,Southampton,deck E,male,52.0,2,79.65,0
+"Taussig, Mrs. Emil (Tillie Mandelbaum)",Mrs,1st class,Southampton,deck E,female,39.0,2,79.65,1
+"Taylor, Mr. Elmer Zebley",Mr,1st class,Southampton,deck C,male,48.0,1,52.0,1
+"Taylor, Mrs. Elmer Zebley (Juliet Cummins Wright)",Mrs,1st class,Southampton,deck C,female,28.0,1,52.0,1
+"Thayer, Mr. John Borland",Mr,1st class,Cherbourg,deck C,male,49.0,2,110.88,0
+"Thayer, Mr. John Borland Jr",Mr,1st class,Cherbourg,deck C,male,17.0,2,110.88,1
+"Thayer, Mrs. John Borland (Marian Longstreth Morris)",Mrs,1st class,Cherbourg,deck C,female,39.0,2,110.88,1
+"Thorne, Mrs. Gertrude Maybelle",Mrs,1st class,Cherbourg,no deck,female,28.0,0,79.2,1
+"Tucker, Mr. Gilbert Milligan Jr",Mr,1st class,Cherbourg,deck C,male,31.0,0,28.54,1
+"Uruchurtu, Don. Manuel E",other,1st class,Cherbourg,no deck,male,40.0,0,27.72,0
+"Van der hoef, Mr. Wyckoff",Mr,1st class,Southampton,deck B,male,61.0,0,33.5,0
+"Walker, Mr. William Anderson",Mr,1st class,Southampton,deck D,male,47.0,0,34.02,0
+"Ward, Miss. Anna",Miss,1st class,Cherbourg,no deck,female,35.0,0,512.33,1
+"Warren, Mr. Frank Manley",Mr,1st class,Cherbourg,deck D,male,64.0,1,75.25,0
+"Warren, Mrs. Frank Manley (Anna Sophia Atkinson)",Mrs,1st class,Cherbourg,deck D,female,60.0,1,75.25,1
+"Weir, Col. John",other,1st class,Southampton,no deck,male,60.0,0,26.55,0
+"White, Mr. Percival Wayland",Mr,1st class,Southampton,deck D,male,54.0,1,77.29,0
+"White, Mr. Richard Frasar",Mr,1st class,Southampton,deck D,male,21.0,1,77.29,0
+"White, Mrs. John Stuart (Ella Holmes)",Mrs,1st class,Cherbourg,deck C,female,55.0,0,135.63,1
+"Wick, Miss. Mary Natalie",Miss,1st class,Southampton,deck C,female,31.0,2,164.87,1
+"Wick, Mr. George Dennick",Mr,1st class,Southampton,no deck,male,57.0,2,164.87,0
+"Wick, Mrs. George Dennick (Mary Hitchcock)",Mrs,1st class,Southampton,no deck,female,45.0,2,164.87,1
+"Widener, Mr. George Dunton",Mr,1st class,Cherbourg,deck C,male,50.0,2,211.5,0
+"Widener, Mr. Harry Elkins",Mr,1st class,Cherbourg,deck C,male,27.0,2,211.5,0
+"Widener, Mrs. George Dunton (Eleanor Elkins)",Mrs,1st class,Cherbourg,deck C,female,50.0,2,211.5,1
+"Willard, Miss. Constance",Miss,1st class,Southampton,no deck,female,21.0,0,26.55,1
+"Williams, Mr. Charles Duane",Mr,1st class,Cherbourg,no deck,male,51.0,1,61.38,0
+"Williams, Mr. Richard Norris II",Mr,1st class,Cherbourg,no deck,male,21.0,1,61.38,1
+"Williams-Lambert, Mr. Fletcher Fellows",Mr,1st class,Southampton,deck C,male,28.0,0,35.0,0
+"Wilson, Miss. Helen Alice",Miss,1st class,Cherbourg,deck E,female,31.0,0,134.5,1
+"Woolner, Mr. Hugh",Mr,1st class,Southampton,deck C,male,28.0,0,35.5,1
+"Wright, Mr. George",Mr,1st class,Southampton,no deck,male,62.0,0,26.55,0
+"Young, Miss. Marie Grice",Miss,1st class,Cherbourg,deck C,female,36.0,0,135.63,1
+"Abelson, Mr. Samuel",Mr,2nd class,Cherbourg,no deck,male,30.0,1,24.0,0
+"Abelson, Mrs. Samuel (Hannah Wizosky)",Mrs,2nd class,Cherbourg,no deck,female,28.0,1,24.0,1
+"Aldworth, Mr. Charles Augustus",Mr,2nd class,Southampton,no deck,male,30.0,0,13.0,0
+"Andrew, Mr. Edgardo Samuel",Mr,2nd class,Southampton,no deck,male,18.0,0,11.5,0
+"Andrew, Mr. Frank Thomas",Mr,2nd class,Southampton,no deck,male,25.0,0,10.5,0
+"Angle, Mr. William A",Mr,2nd class,Southampton,no deck,male,34.0,1,26.0,0
+"Angle, Mrs. William A (Florence 'Mary' Agnes Hughes)",Mrs,2nd class,Southampton,no deck,female,36.0,1,26.0,1
+"Ashby, Mr. John",Mr,2nd class,Southampton,no deck,male,57.0,0,13.0,0
+"Bailey, Mr. Percy Andrew",Mr,2nd class,Southampton,no deck,male,18.0,0,11.5,0
+"Baimbrigge, Mr. Charles Robert",Mr,2nd class,Southampton,no deck,male,23.0,0,10.5,0
+"Ball, Mrs. (Ada E Hall)",Mrs,2nd class,Southampton,deck D,female,36.0,0,13.0,1
+"Banfield, Mr. Frederick James",Mr,2nd class,Southampton,no deck,male,28.0,0,10.5,0
+"Bateman, Rev. Robert James",Rev,2nd class,Southampton,no deck,male,51.0,0,12.52,0
+"Beane, Mr. Edward",Mr,2nd class,Southampton,no deck,male,32.0,1,26.0,1
+"Beane, Mrs. Edward (Ethel Clarke)",Mrs,2nd class,Southampton,no deck,female,19.0,1,26.0,1
+"Beauchamp, Mr. Henry James",Mr,2nd class,Southampton,no deck,male,28.0,0,26.0,0
+"Becker, Master. Richard F",Master,2nd class,Southampton,deck F,male,1.0,3,39.0,1
+"Becker, Miss. Marion Louise",Miss,2nd class,Southampton,deck F,female,4.0,3,39.0,1
+"Becker, Miss. Ruth Elizabeth",Miss,2nd class,Southampton,deck F,female,12.0,3,39.0,1
+"Becker, Mrs. Allen Oliver (Nellie E Baumgardner)",Mrs,2nd class,Southampton,deck F,female,36.0,3,39.0,1
+"Beesley, Mr. Lawrence",Mr,2nd class,Southampton,deck D,male,34.0,0,13.0,1
+"Bentham, Miss. Lilian W",Miss,2nd class,Southampton,no deck,female,19.0,0,13.0,1
+"Berriman, Mr. William John",Mr,2nd class,Southampton,no deck,male,23.0,0,13.0,0
+"Botsford, Mr. William Hull",Mr,2nd class,Southampton,no deck,male,26.0,0,13.0,0
+"Bowenur, Mr. Solomon",Mr,2nd class,Southampton,no deck,male,42.0,0,13.0,0
+"Bracken, Mr. James H",Mr,2nd class,Southampton,no deck,male,27.0,0,13.0,0
+"Brown, Miss. Amelia 'Mildred'",Miss,2nd class,Southampton,deck F,female,24.0,0,13.0,1
+"Brown, Miss. Edith Eileen",Miss,2nd class,Southampton,no deck,female,15.0,2,39.0,1
+"Brown, Mr. Thomas William Solomon",Mr,2nd class,Southampton,no deck,male,60.0,2,39.0,0
+"Brown, Mrs. Thomas William Solomon (Elizabeth Catherine Ford)",Mrs,2nd class,Southampton,no deck,female,40.0,2,39.0,1
+"Bryhl, Miss. Dagmar Jenny Ingeborg",Miss,2nd class,Southampton,no deck,female,20.0,1,26.0,1
+"Bryhl, Mr. Kurt Arnold Gottfrid",Mr,2nd class,Southampton,no deck,male,25.0,1,26.0,0
+"Buss, Miss. Kate",Miss,2nd class,Southampton,no deck,female,36.0,0,13.0,1
+"Butler, Mr. Reginald Fenton",Mr,2nd class,Southampton,no deck,male,25.0,0,13.0,0
+"Byles, Rev. Thomas Roussel Davids",Rev,2nd class,Southampton,no deck,male,42.0,0,13.0,0
+"Bystrom, Mrs. (Karolina)",Mrs,2nd class,Southampton,no deck,female,42.0,0,13.0,1
+"Caldwell, Master. Alden Gates",Master,2nd class,Southampton,no deck,male,0.83,2,29.0,1
+"Caldwell, Mr. Albert Francis",Mr,2nd class,Southampton,no deck,male,26.0,2,29.0,1
+"Caldwell, Mrs. Albert Francis (Sylvia Mae Harbaugh)",Mrs,2nd class,Southampton,no deck,female,22.0,2,29.0,1
+"Cameron, Miss. Clear Annie",Miss,2nd class,Southampton,no deck,female,35.0,0,21.0,1
+"Campbell, Mr. William",Mr,2nd class,Southampton,no deck,male,28.0,0,0.0,0
+"Carbines, Mr. William",Mr,2nd class,Southampton,no deck,male,19.0,0,13.0,0
+"Carter, Mrs. Ernest Courtenay (Lilian Hughes)",Mrs,2nd class,Southampton,no deck,female,44.0,1,26.0,0
+"Carter, Rev. Ernest Courtenay",Rev,2nd class,Southampton,no deck,male,54.0,1,26.0,0
+"Chapman, Mr. Charles Henry",Mr,2nd class,Southampton,no deck,male,52.0,0,13.5,0
+"Chapman, Mr. John Henry",Mr,2nd class,Southampton,no deck,male,37.0,1,26.0,0
+"Chapman, Mrs. John Henry (Sara Elizabeth Lawry)",Mrs,2nd class,Southampton,no deck,female,29.0,1,26.0,0
+"Christy, Miss. Julie Rachel",Miss,2nd class,Southampton,no deck,female,25.0,2,30.0,1
+"Christy, Mrs. (Alice Frances)",Mrs,2nd class,Southampton,no deck,female,45.0,2,30.0,1
+"Clarke, Mr. Charles Valentine",Mr,2nd class,Southampton,no deck,male,29.0,1,26.0,0
+"Clarke, Mrs. Charles V (Ada Maria Winfield)",Mrs,2nd class,Southampton,no deck,female,28.0,1,26.0,1
+"Coleridge, Mr. Reginald Charles",Mr,2nd class,Southampton,no deck,male,29.0,0,10.5,0
+"Collander, Mr. Erik Gustaf",Mr,2nd class,Southampton,no deck,male,28.0,0,13.0,0
+"Collett, Mr. Sidney C Stuart",Mr,2nd class,Southampton,no deck,male,24.0,0,10.5,1
+"Collyer, Miss. Marjorie 'Lottie'",Miss,2nd class,Southampton,no deck,female,8.0,2,26.25,1
+"Collyer, Mr. Harvey",Mr,2nd class,Southampton,no deck,male,31.0,2,26.25,0
+"Collyer, Mrs. Harvey (Charlotte Annie Tate)",Mrs,2nd class,Southampton,no deck,female,31.0,2,26.25,1
+"Cook, Mrs. (Selena Rogers)",Mrs,2nd class,Southampton,deck F,female,22.0,0,10.5,1
+"Corbett, Mrs. Walter H (Irene Colvin)",Mrs,2nd class,Southampton,no deck,female,30.0,0,13.0,0
+"Corey, Mrs. Percy C (Mary Phyllis Elizabeth Miller)",Mrs,2nd class,Southampton,no deck,female,28.0,0,21.0,0
+"Cotterill, Mr. Henry 'Harry'",Mr,2nd class,Southampton,no deck,male,21.0,0,11.5,0
+"Cunningham, Mr. Alfred Fleming",Mr,2nd class,Southampton,no deck,male,28.0,0,0.0,0
+"Davies, Master. John Morgan Jr",Master,2nd class,Southampton,no deck,male,8.0,2,36.75,1
+"Davies, Mr. Charles Henry",Mr,2nd class,Southampton,no deck,male,18.0,0,73.5,0
+"Davies, Mrs. John Morgan (Elizabeth Agnes Mary White)",Mrs,2nd class,Southampton,no deck,female,48.0,2,36.75,1
+"Davis, Miss. Mary",Miss,2nd class,Southampton,no deck,female,28.0,0,13.0,1
+"de Brito, Mr. Jose Joaquim",Mr,2nd class,Southampton,no deck,male,32.0,0,13.0,0
+"Deacon, Mr. Percy William",Mr,2nd class,Southampton,no deck,male,17.0,0,73.5,0
+"del Carlo, Mr. Sebastiano",Mr,2nd class,Cherbourg,no deck,male,29.0,1,27.72,0
+"del Carlo, Mrs. Sebastiano (Argenia Genovesi)",Mrs,2nd class,Cherbourg,no deck,female,24.0,1,27.72,1
+"Denbury, Mr. Herbert",Mr,2nd class,Southampton,no deck,male,25.0,0,31.5,0
+"Dibden, Mr. William",Mr,2nd class,Southampton,no deck,male,18.0,0,73.5,0
+"Doling, Miss. Elsie",Miss,2nd class,Southampton,no deck,female,18.0,1,23.0,1
+"Doling, Mrs. John T (Ada Julia Bone)",Mrs,2nd class,Southampton,no deck,female,34.0,1,23.0,1
+"Downton, Mr. William James",Mr,2nd class,Southampton,no deck,male,54.0,0,26.0,0
+"Drew, Master. Marshall Brines",Master,2nd class,Southampton,no deck,male,8.0,2,32.5,1
+"Drew, Mr. James Vivian",Mr,2nd class,Southampton,no deck,male,42.0,2,32.5,0
+"Drew, Mrs. James Vivian (Lulu Thorne Christian)",Mrs,2nd class,Southampton,no deck,female,34.0,2,32.5,1
+"Duran y More, Miss. Asuncion",Miss,2nd class,Cherbourg,no deck,female,27.0,1,13.86,1
+"Duran y More, Miss. Florentina",Miss,2nd class,Cherbourg,no deck,female,30.0,1,13.86,1
+"Eitemiller, Mr. George Floyd",Mr,2nd class,Southampton,no deck,male,23.0,0,13.0,0
+"Enander, Mr. Ingvar",Mr,2nd class,Southampton,no deck,male,21.0,0,13.0,0
+"Fahlstrom, Mr. Arne Jonas",Mr,2nd class,Southampton,no deck,male,18.0,0,13.0,0
+"Faunthorpe, Mr. Harry",Mr,2nd class,Southampton,no deck,male,40.0,1,26.0,0
+"Faunthorpe, Mrs. Lizzie (Elizabeth Anne Wilkinson)",Mrs,2nd class,Southampton,no deck,female,29.0,1,26.0,1
+"Fillbrook, Mr. Joseph Charles",Mr,2nd class,Southampton,no deck,male,18.0,0,10.5,0
+"Fox, Mr. Stanley Hubert",Mr,2nd class,Southampton,no deck,male,36.0,0,13.0,0
+"Frost, Mr. Anthony Wood 'Archie'",Mr,2nd class,Southampton,no deck,male,28.0,0,0.0,0
+"Funk, Miss. Annie Clemmer",Miss,2nd class,Southampton,no deck,female,38.0,0,13.0,0
+"Fynney, Mr. Joseph J",Mr,2nd class,Southampton,no deck,male,35.0,0,26.0,0
+"Gale, Mr. Harry",Mr,2nd class,Southampton,no deck,male,38.0,1,21.0,0
+"Gale, Mr. Shadrach",Mr,2nd class,Southampton,no deck,male,34.0,1,21.0,0
+"Garside, Miss. Ethel",Miss,2nd class,Southampton,no deck,female,34.0,0,13.0,1
+"Gaskell, Mr. Alfred",Mr,2nd class,Southampton,no deck,male,16.0,0,26.0,0
+"Gavey, Mr. Lawrence",Mr,2nd class,Southampton,no deck,male,26.0,0,10.5,0
+"Gilbert, Mr. William",Mr,2nd class,Southampton,no deck,male,47.0,0,10.5,0
+"Giles, Mr. Edgar",Mr,2nd class,Southampton,no deck,male,21.0,1,11.5,0
+"Giles, Mr. Frederick Edward",Mr,2nd class,Southampton,no deck,male,21.0,1,11.5,0
+"Giles, Mr. Ralph",Mr,2nd class,Southampton,no deck,male,24.0,0,13.5,0
+"Gill, Mr. John William",Mr,2nd class,Southampton,no deck,male,24.0,0,13.0,0
+"Gillespie, Mr. William Henry",Mr,2nd class,Southampton,no deck,male,34.0,0,13.0,0
+"Givard, Mr. Hans Kristensen",Mr,2nd class,Southampton,no deck,male,30.0,0,13.0,0
+"Greenberg, Mr. Samuel",Mr,2nd class,Southampton,no deck,male,52.0,0,13.0,0
+"Hale, Mr. Reginald",Mr,2nd class,Southampton,no deck,male,30.0,0,13.0,0
+"Hamalainen, Master. Viljo",Master,2nd class,Southampton,no deck,male,0.67,2,14.5,1
+"Hamalainen, Mrs. William (Anna)",Mrs,2nd class,Southampton,no deck,female,24.0,2,14.5,1
+"Harbeck, Mr. William H",Mr,2nd class,Southampton,no deck,male,44.0,0,13.0,0
+"Harper, Miss. Annie Jessie 'Nina'",Miss,2nd class,Southampton,no deck,female,6.0,1,33.0,1
+"Harper, Rev. John",Rev,2nd class,Southampton,no deck,male,28.0,1,33.0,0
+"Harris, Mr. George",Mr,2nd class,Southampton,no deck,male,62.0,0,10.5,1
+"Harris, Mr. Walter",Mr,2nd class,Southampton,no deck,male,30.0,0,10.5,0
+"Hart, Miss. Eva Miriam",Miss,2nd class,Southampton,no deck,female,7.0,2,26.25,1
+"Hart, Mr. Benjamin",Mr,2nd class,Southampton,no deck,male,43.0,2,26.25,0
+"Hart, Mrs. Benjamin (Esther Ada Bloomfield)",Mrs,2nd class,Southampton,no deck,female,45.0,2,26.25,1
+"Herman, Miss. Alice",Miss,2nd class,Southampton,no deck,female,24.0,3,65.0,1
+"Herman, Miss. Kate",Miss,2nd class,Southampton,no deck,female,24.0,3,65.0,1
+"Herman, Mr. Samuel",Mr,2nd class,Southampton,no deck,male,49.0,3,65.0,0
+"Herman, Mrs. Samuel (Jane Laver)",Mrs,2nd class,Southampton,no deck,female,48.0,3,65.0,1
+"Hewlett, Mrs. (Mary D Kingcome)",Mrs,2nd class,Southampton,no deck,female,55.0,0,16.0,1
+"Hickman, Mr. Leonard Mark",Mr,2nd class,Southampton,no deck,male,24.0,2,73.5,0
+"Hickman, Mr. Lewis",Mr,2nd class,Southampton,no deck,male,32.0,2,73.5,0
+"Hickman, Mr. Stanley George",Mr,2nd class,Southampton,no deck,male,21.0,2,73.5,0
+"Hiltunen, Miss. Marta",Miss,2nd class,Southampton,no deck,female,18.0,2,13.0,0
+"Hocking, Miss. Ellen 'Nellie'",Miss,2nd class,Southampton,no deck,female,20.0,3,23.0,1
+"Hocking, Mr. Richard George",Mr,2nd class,Southampton,no deck,male,23.0,3,11.5,0
+"Hocking, Mr. Samuel James Metcalfe",Mr,2nd class,Southampton,no deck,male,36.0,0,13.0,0
+"Hocking, Mrs. Elizabeth (Eliza Needs)",Mrs,2nd class,Southampton,no deck,female,54.0,4,23.0,1
+"Hodges, Mr. Henry Price",Mr,2nd class,Southampton,no deck,male,50.0,0,13.0,0
+"Hold, Mr. Stephen",Mr,2nd class,Southampton,no deck,male,44.0,1,26.0,0
+"Hold, Mrs. Stephen (Annie Margaret Hill)",Mrs,2nd class,Southampton,no deck,female,29.0,1,26.0,1
+"Hood, Mr. Ambrose Jr",Mr,2nd class,Southampton,no deck,male,21.0,0,73.5,0
+"Hosono, Mr. Masabumi",Mr,2nd class,Southampton,no deck,male,42.0,0,13.0,1
+"Howard, Mr. Benjamin",Mr,2nd class,Southampton,no deck,male,63.0,1,26.0,0
+"Howard, Mrs. Benjamin (Ellen Truelove Arman)",Mrs,2nd class,Southampton,no deck,female,60.0,1,26.0,0
+"Hunt, Mr. George Henry",Mr,2nd class,Southampton,no deck,male,33.0,0,12.28,0
+"Ilett, Miss. Bertha",Miss,2nd class,Southampton,no deck,female,17.0,0,10.5,1
+"Jacobsohn, Mr. Sidney Samuel",Mr,2nd class,Southampton,no deck,male,42.0,1,27.0,0
+"Jacobsohn, Mrs. Sidney Samuel (Amy Frances Christy)",Mrs,2nd class,Southampton,no deck,female,24.0,3,27.0,1
+"Jarvis, Mr. John Denzil",Mr,2nd class,Southampton,no deck,male,47.0,0,15.0,0
+"Jefferys, Mr. Clifford Thomas",Mr,2nd class,Southampton,no deck,male,24.0,2,31.5,0
+"Jefferys, Mr. Ernest Wilfred",Mr,2nd class,Southampton,no deck,male,22.0,2,31.5,0
+"Jenkin, Mr. Stephen Curnow",Mr,2nd class,Southampton,no deck,male,32.0,0,10.5,0
+"Jerwan, Mrs. Amin S (Marie Marthe Thuillard)",Mrs,2nd class,Cherbourg,deck D,female,23.0,0,13.79,1
+"Kantor, Mr. Sinai",Mr,2nd class,Southampton,no deck,male,34.0,1,26.0,0
+"Kantor, Mrs. Sinai (Miriam Sternin)",Mrs,2nd class,Southampton,no deck,female,24.0,1,26.0,1
+"Karnes, Mrs. J Frank (Claire Bennett)",Mrs,2nd class,Southampton,no deck,female,22.0,0,21.0,0
+"Keane, Miss. Nora A",Miss,2nd class,Queenstown,deck E,female,28.0,0,12.35,1
+"Keane, Mr. Daniel",Mr,2nd class,Queenstown,no deck,male,35.0,0,12.35,0
+"Kelly, Mrs. Florence 'Fannie'",Mrs,2nd class,Southampton,no deck,female,45.0,0,13.5,1
+"Kirkland, Rev. Charles Leonard",Rev,2nd class,Queenstown,no deck,male,57.0,0,12.35,0
+"Knight, Mr. Robert J",Mr,2nd class,Southampton,no deck,male,28.0,0,0.0,0
+"Kvillner, Mr. Johan Henrik Johannesson",Mr,2nd class,Southampton,no deck,male,31.0,0,10.5,0
+"Lahtinen, Mrs. William (Anna Sylfven)",Mrs,2nd class,Southampton,no deck,female,26.0,2,26.0,0
+"Lahtinen, Rev. William",Rev,2nd class,Southampton,no deck,male,30.0,2,26.0,0
+"Lamb, Mr. John Joseph",Mr,2nd class,Queenstown,no deck,male,28.0,0,10.71,0
+"Laroche, Miss. Louise",Miss,2nd class,Cherbourg,no deck,female,1.0,3,41.58,1
+"Laroche, Miss. Simonne Marie Anne Andree",Miss,2nd class,Cherbourg,no deck,female,3.0,3,41.58,1
+"Laroche, Mr. Joseph Philippe Lemercier",Mr,2nd class,Cherbourg,no deck,male,25.0,3,41.58,0
+"Laroche, Mrs. Joseph (Juliette Marie Louise Lafargue)",Mrs,2nd class,Cherbourg,no deck,female,22.0,3,41.58,1
+"Lehmann, Miss. Bertha",Miss,2nd class,Cherbourg,no deck,female,17.0,0,12.0,1
+"Leitch, Miss. Jessie Wills",Miss,2nd class,Southampton,no deck,female,28.0,0,33.0,1
+"Lemore, Mrs. (Amelia Milley)",Mrs,2nd class,Southampton,deck F,female,34.0,0,10.5,1
+"Levy, Mr. Rene Jacques",Mr,2nd class,Cherbourg,deck D,male,36.0,0,12.88,0
+"Leyson, Mr. Robert William Norman",Mr,2nd class,Southampton,no deck,male,24.0,0,10.5,0
+"Lingane, Mr. John",Mr,2nd class,Queenstown,no deck,male,61.0,0,12.35,0
+"Louch, Mr. Charles Alexander",Mr,2nd class,Southampton,no deck,male,50.0,1,26.0,0
+"Louch, Mrs. Charles Alexander (Alice Adelaide Slow)",Mrs,2nd class,Southampton,no deck,female,42.0,1,26.0,1
+"Mack, Mrs. (Mary)",Mrs,2nd class,Southampton,deck E,female,57.0,0,10.5,0
+"Malachard, Mr. Noel",Mr,2nd class,Cherbourg,deck D,male,28.0,0,15.05,0
+"Mallet, Master. Andre",Master,2nd class,Cherbourg,no deck,male,1.0,2,37.0,1
+"Mallet, Mr. Albert",Mr,2nd class,Cherbourg,no deck,male,31.0,2,37.0,0
+"Mallet, Mrs. Albert (Antoinette Magnin)",Mrs,2nd class,Cherbourg,no deck,female,24.0,2,37.0,1
+"Mangiavacchi, Mr. Serafino Emilio",Mr,2nd class,Cherbourg,no deck,male,28.0,0,15.58,0
+"Matthews, Mr. William John",Mr,2nd class,Southampton,no deck,male,30.0,0,13.0,0
+"Maybery, Mr. Frank Hubert",Mr,2nd class,Southampton,no deck,male,40.0,0,16.0,0
+"McCrae, Mr. Arthur Gordon",Mr,2nd class,Southampton,no deck,male,32.0,0,13.5,0
+"McCrie, Mr. James Matthew",Mr,2nd class,Southampton,no deck,male,30.0,0,13.0,0
+"McKane, Mr. Peter David",Mr,2nd class,Southampton,no deck,male,46.0,0,26.0,0
+"Mellinger, Miss. Madeleine Violet",Miss,2nd class,Southampton,no deck,female,13.0,1,19.5,1
+"Mellinger, Mrs. (Elizabeth Anne Maidment)",Mrs,2nd class,Southampton,no deck,female,41.0,1,19.5,1
+"Mellors, Mr. William John",Mr,2nd class,Southampton,no deck,male,19.0,0,10.5,1
+"Meyer, Mr. August",Mr,2nd class,Southampton,no deck,male,39.0,0,13.0,0
+"Milling, Mr. Jacob Christian",Mr,2nd class,Southampton,no deck,male,48.0,0,13.0,0
+"Mitchell, Mr. Henry Michael",Mr,2nd class,Southampton,no deck,male,70.0,0,10.5,0
+"Montvila, Rev. Juozas",Rev,2nd class,Southampton,no deck,male,27.0,0,13.0,0
+"Moraweck, Dr. Ernest",Dr,2nd class,Southampton,no deck,male,54.0,0,14.0,0
+"Morley, Mr. Henry Samuel ('Mr Henry Marshall')",Mr,2nd class,Southampton,no deck,male,39.0,0,26.0,0
+"Mudd, Mr. Thomas Charles",Mr,2nd class,Southampton,no deck,male,16.0,0,10.5,0
+"Myles, Mr. Thomas Francis",Mr,2nd class,Queenstown,no deck,male,62.0,0,9.69,0
+"Nasser, Mr. Nicholas",Mr,2nd class,Cherbourg,no deck,male,32.5,1,30.07,0
+"Nasser, Mrs. Nicholas (Adele Achem)",Mrs,2nd class,Cherbourg,no deck,female,14.0,1,30.07,1
+"Navratil, Master. Edmond Roger",Master,2nd class,Southampton,deck F,male,2.0,2,26.0,1
+"Navratil, Master. Michel M",Master,2nd class,Southampton,deck F,male,3.0,2,26.0,1
+"Navratil, Mr. Michel ('Louis M Hoffman')",Mr,2nd class,Southampton,deck F,male,36.5,2,26.0,0
+"Nesson, Mr. Israel",Mr,2nd class,Southampton,deck F,male,26.0,0,13.0,0
+"Nicholls, Mr. Joseph Charles",Mr,2nd class,Southampton,no deck,male,19.0,2,36.75,0
+"Norman, Mr. Robert Douglas",Mr,2nd class,Southampton,no deck,male,28.0,0,13.5,0
+"Nourney, Mr. Alfred ('Baron von Drachstedt')",Mr,2nd class,Cherbourg,deck D,male,20.0,0,13.86,1
+"Nye, Mrs. (Elizabeth Ramell)",Mrs,2nd class,Southampton,deck F,female,29.0,0,10.5,1
+"Otter, Mr. Richard",Mr,2nd class,Southampton,no deck,male,39.0,0,13.0,0
+"Oxenham, Mr. Percy Thomas",Mr,2nd class,Southampton,no deck,male,22.0,0,10.5,1
+"Padro y Manent, Mr. Julian",Mr,2nd class,Cherbourg,no deck,male,28.0,0,13.86,1
+"Pain, Dr. Alfred",Dr,2nd class,Southampton,no deck,male,23.0,0,10.5,0
+"Pallas y Castello, Mr. Emilio",Mr,2nd class,Cherbourg,no deck,male,29.0,0,13.86,1
+"Parker, Mr. Clifford Richard",Mr,2nd class,Southampton,no deck,male,28.0,0,10.5,0
+"Parkes, Mr. Francis 'Frank'",Mr,2nd class,Southampton,no deck,male,28.0,0,0.0,0
+"Parrish, Mrs. (Lutie Davis)",Mrs,2nd class,Southampton,no deck,female,50.0,1,26.0,1
+"Pengelly, Mr. Frederick William",Mr,2nd class,Southampton,no deck,male,19.0,0,10.5,0
+"Pernot, Mr. Rene",Mr,2nd class,Cherbourg,no deck,male,28.0,0,15.05,0
+"Peruschitz, Rev. Joseph Maria",Rev,2nd class,Southampton,no deck,male,41.0,0,13.0,0
+"Phillips, Miss. Alice Frances Louisa",Miss,2nd class,Southampton,no deck,female,21.0,1,21.0,1
+"Phillips, Miss. Kate Florence ('Mrs Kate Louise Phillips Marshall')",Miss,2nd class,Southampton,no deck,female,19.0,0,26.0,1
+"Phillips, Mr. Escott Robert",Mr,2nd class,Southampton,no deck,male,43.0,1,21.0,0
+"Pinsky, Mrs. (Rosa)",Mrs,2nd class,Southampton,no deck,female,32.0,0,13.0,1
+"Ponesell, Mr. Martin",Mr,2nd class,Southampton,no deck,male,34.0,0,13.0,0
+"Portaluppi, Mr. Emilio Ilario Giuseppe",Mr,2nd class,Cherbourg,no deck,male,30.0,0,12.74,1
+"Pulbaum, Mr. Franz",Mr,2nd class,Cherbourg,no deck,male,27.0,0,15.03,0
+"Quick, Miss. Phyllis May",Miss,2nd class,Southampton,no deck,female,2.0,2,26.0,1
+"Quick, Miss. Winifred Vera",Miss,2nd class,Southampton,no deck,female,8.0,2,26.0,1
+"Quick, Mrs. Frederick Charles (Jane Richards)",Mrs,2nd class,Southampton,no deck,female,33.0,2,26.0,1
+"Reeves, Mr. David",Mr,2nd class,Southampton,no deck,male,36.0,0,10.5,0
+"Renouf, Mr. Peter Henry",Mr,2nd class,Southampton,no deck,male,34.0,1,21.0,0
+"Renouf, Mrs. Peter Henry (Lillian Jefferys)",Mrs,2nd class,Southampton,no deck,female,30.0,3,21.0,1
+"Reynaldo, Ms. Encarnacion",other,2nd class,Southampton,no deck,female,28.0,0,13.0,1
+"Richard, Mr. Emile",Mr,2nd class,Cherbourg,no deck,male,23.0,0,15.05,0
+"Richards, Master. George Sibley",Master,2nd class,Southampton,no deck,male,0.83,2,18.75,1
+"Richards, Master. William Rowe",Master,2nd class,Southampton,no deck,male,3.0,2,18.75,1
+"Richards, Mrs. Sidney (Emily Hocking)",Mrs,2nd class,Southampton,no deck,female,24.0,5,18.75,1
+"Ridsdale, Miss. Lucy",Miss,2nd class,Southampton,no deck,female,50.0,0,10.5,1
+"Rogers, Mr. Reginald Harry",Mr,2nd class,Southampton,no deck,male,19.0,0,10.5,0
+"Rugg, Miss. Emily",Miss,2nd class,Southampton,no deck,female,21.0,0,10.5,1
+"Schmidt, Mr. August",Mr,2nd class,Southampton,no deck,male,26.0,0,13.0,0
+"Sedgwick, Mr. Charles Frederick Waddington",Mr,2nd class,Southampton,no deck,male,25.0,0,13.0,0
+"Sharp, Mr. Percival James R",Mr,2nd class,Southampton,no deck,male,27.0,0,26.0,0
+"Shelley, Mrs. William (Imanita Parrish Hall)",Mrs,2nd class,Southampton,no deck,female,25.0,1,26.0,1
+"Silven, Miss. Lyyli Karoliina",Miss,2nd class,Southampton,no deck,female,18.0,2,13.0,1
+"Sincock, Miss. Maude",Miss,2nd class,Southampton,no deck,female,20.0,0,36.75,1
+"Sinkkonen, Miss. Anna",Miss,2nd class,Southampton,no deck,female,30.0,0,13.0,1
+"Sjostedt, Mr. Ernst Adolf",Mr,2nd class,Southampton,no deck,male,59.0,0,13.5,0
+"Slayter, Miss. Hilda Mary",Miss,2nd class,Queenstown,no deck,female,30.0,0,12.35,1
+"Slemen, Mr. Richard James",Mr,2nd class,Southampton,no deck,male,35.0,0,10.5,0
+"Smith, Miss. Marion Elsie",Miss,2nd class,Southampton,no deck,female,40.0,0,13.0,1
+"Sobey, Mr. Samuel James Hayden",Mr,2nd class,Southampton,no deck,male,25.0,0,13.0,0
+"Stanton, Mr. Samuel Ward",Mr,2nd class,Cherbourg,no deck,male,41.0,0,15.05,0
+"Stokes, Mr. Philip Joseph",Mr,2nd class,Southampton,no deck,male,25.0,0,10.5,0
+"Swane, Mr. George",Mr,2nd class,Southampton,deck F,male,18.5,0,13.0,0
+"Sweet, Mr. George Frederick",Mr,2nd class,Southampton,no deck,male,14.0,0,65.0,0
+"Toomey, Miss. Ellen",Miss,2nd class,Southampton,no deck,female,50.0,0,10.5,1
+"Troupiansky, Mr. Moses Aaron",Mr,2nd class,Southampton,no deck,male,23.0,0,13.0,0
+"Trout, Mrs. William H (Jessie L)",Mrs,2nd class,Southampton,no deck,female,28.0,0,12.65,1
+"Troutt, Miss. Edwina Celia 'Winnie'",Miss,2nd class,Southampton,deck E,female,27.0,0,10.5,1
+"Turpin, Mr. William John Robert",Mr,2nd class,Southampton,no deck,male,29.0,1,21.0,0
+"Turpin, Mrs. William John Robert (Dorothy Ann Wonnacott)",Mrs,2nd class,Southampton,no deck,female,27.0,1,21.0,0
+"Veal, Mr. James",Mr,2nd class,Southampton,no deck,male,40.0,0,13.0,0
+"Walcroft, Miss. Nellie",Miss,2nd class,Southampton,no deck,female,31.0,0,21.0,1
+"Ware, Mr. John James",Mr,2nd class,Southampton,no deck,male,30.0,1,21.0,0
+"Ware, Mr. William Jeffery",Mr,2nd class,Southampton,no deck,male,23.0,1,10.5,0
+"Ware, Mrs. John James (Florence Louise Long)",Mrs,2nd class,Southampton,no deck,female,31.0,0,21.0,1
+"Watson, Mr. Ennis Hastings",Mr,2nd class,Southampton,no deck,male,28.0,0,0.0,0
+"Watt, Miss. Bertha J",Miss,2nd class,Southampton,no deck,female,12.0,0,15.75,1
+"Watt, Mrs. James (Elizabeth 'Bessie' Inglis Milne)",Mrs,2nd class,Southampton,no deck,female,40.0,0,15.75,1
+"Webber, Miss. Susan",Miss,2nd class,Southampton,deck E,female,32.5,0,13.0,1
+"Weisz, Mr. Leopold",Mr,2nd class,Southampton,no deck,male,27.0,1,26.0,0
+"Weisz, Mrs. Leopold (Mathilde Francoise Pede)",Mrs,2nd class,Southampton,no deck,female,29.0,1,26.0,1
+"Wells, Master. Ralph Lester",Master,2nd class,Southampton,no deck,male,2.0,2,23.0,1
+"Wells, Miss. Joan",Miss,2nd class,Southampton,no deck,female,4.0,2,23.0,1
+"Wells, Mrs. Arthur Henry ('Addie' Dart Trevaskis)",Mrs,2nd class,Southampton,no deck,female,29.0,2,23.0,1
+"West, Miss. Barbara J",Miss,2nd class,Southampton,no deck,female,0.92,3,27.75,1
+"West, Miss. Constance Mirium",Miss,2nd class,Southampton,no deck,female,5.0,3,27.75,1
+"West, Mr. Edwy Arthur",Mr,2nd class,Southampton,no deck,male,36.0,3,27.75,0
+"West, Mrs. Edwy Arthur (Ada Mary Worth)",Mrs,2nd class,Southampton,no deck,female,33.0,3,27.75,1
+"Wheadon, Mr. Edward H",Mr,2nd class,Southampton,no deck,male,66.0,0,10.5,0
+"Wheeler, Mr. Edwin 'Frederick'",Mr,2nd class,Southampton,no deck,male,28.0,0,12.88,0
+"Wilhelms, Mr. Charles",Mr,2nd class,Southampton,no deck,male,31.0,0,13.0,1
+"Williams, Mr. Charles Eugene",Mr,2nd class,Southampton,no deck,male,28.0,0,13.0,1
+"Wright, Miss. Marion",Miss,2nd class,Southampton,no deck,female,26.0,0,13.5,1
+"Yrois, Miss. Henriette ('Mrs Harbeck')",Miss,2nd class,Southampton,no deck,female,24.0,0,13.0,0
+"Abbing, Mr. Anthony",Mr,3rd class,Southampton,no deck,male,42.0,0,7.55,0
+"Abbott, Master. Eugene Joseph",Master,3rd class,Southampton,no deck,male,13.0,2,20.25,0
+"Abbott, Mr. Rossmore Edward",Mr,3rd class,Southampton,no deck,male,16.0,2,20.25,0
+"Abbott, Mrs. Stanton (Rosa Hunt)",Mrs,3rd class,Southampton,no deck,female,35.0,2,20.25,1
+"Abelseth, Miss. Karen Marie",Miss,3rd class,Southampton,no deck,female,16.0,0,7.65,1
+"Abelseth, Mr. Olaus Jorgensen",Mr,3rd class,Southampton,deck F,male,25.0,0,7.65,1
+"Abrahamsson, Mr. Abraham August Johannes",Mr,3rd class,Southampton,no deck,male,20.0,0,7.92,1
+"Abrahim, Mrs. Joseph (Sophie Halaut Easu)",Mrs,3rd class,Cherbourg,no deck,female,18.0,0,7.23,1
+"Adahl, Mr. Mauritz Nils Martin",Mr,3rd class,Southampton,no deck,male,30.0,0,7.25,0
+"Adams, Mr. John",Mr,3rd class,Southampton,no deck,male,26.0,0,8.05,0
+"Ahlin, Mrs. Johan (Johanna Persdotter Larsson)",Mrs,3rd class,Southampton,no deck,female,40.0,1,9.48,0
+"Aks, Master. Philip Frank",Master,3rd class,Southampton,no deck,male,0.83,1,9.35,1
+"Aks, Mrs. Sam (Leah Rosen)",Mrs,3rd class,Southampton,no deck,female,18.0,1,9.35,1
+"Albimona, Mr. Nassef Cassem",Mr,3rd class,Cherbourg,no deck,male,26.0,0,18.79,1
+"Alexander, Mr. William",Mr,3rd class,Southampton,no deck,male,26.0,0,7.89,0
+"Alhomaki, Mr. Ilmari Rudolf",Mr,3rd class,Southampton,no deck,male,20.0,0,7.92,0
+"Ali, Mr. Ahmed",Mr,3rd class,Southampton,no deck,male,24.0,0,7.05,0
+"Ali, Mr. William",Mr,3rd class,Southampton,no deck,male,25.0,0,7.05,0
+"Allen, Mr. William Henry",Mr,3rd class,Southampton,no deck,male,35.0,0,8.05,0
+"Allum, Mr. Owen George",Mr,3rd class,Southampton,no deck,male,18.0,0,8.3,0
+"Andersen, Mr. Albert Karvin",Mr,3rd class,Southampton,no deck,male,32.0,0,22.52,0
+"Andersen-Jensen, Miss. Carla Christine Nielsine",Miss,3rd class,Southampton,no deck,female,19.0,1,7.85,1
+"Andersson, Master. Sigvard Harald Elias",Master,3rd class,Southampton,no deck,male,4.0,6,31.28,0
+"Andersson, Miss. Ebba Iris Alfrida",Miss,3rd class,Southampton,no deck,female,6.0,6,31.28,0
+"Andersson, Miss. Ellis Anna Maria",Miss,3rd class,Southampton,no deck,female,2.0,6,31.28,0
+"Andersson, Miss. Erna Alexandra",Miss,3rd class,Southampton,no deck,female,17.0,6,7.92,1
+"Andersson, Miss. Ida Augusta Margareta",Miss,3rd class,Southampton,no deck,female,38.0,6,7.78,0
+"Andersson, Miss. Ingeborg Constanzia",Miss,3rd class,Southampton,no deck,female,9.0,6,31.28,0
+"Andersson, Miss. Sigrid Elisabeth",Miss,3rd class,Southampton,no deck,female,11.0,6,31.28,0
+"Andersson, Mr. Anders Johan",Mr,3rd class,Southampton,no deck,male,39.0,6,31.28,0
+"Andersson, Mr. August Edvard ('Wennerstrom')",Mr,3rd class,Southampton,no deck,male,27.0,0,7.8,1
+"Andersson, Mr. Johan Samuel",Mr,3rd class,Southampton,no deck,male,26.0,0,7.78,0
+"Andersson, Mrs. Anders Johan (Alfrida Konstantia Brogren)",Mrs,3rd class,Southampton,no deck,female,39.0,6,31.28,0
+"Andreasson, Mr. Paul Edvin",Mr,3rd class,Southampton,no deck,male,20.0,0,7.85,0
+"Angheloff, Mr. Minko",Mr,3rd class,Southampton,no deck,male,26.0,0,7.9,0
+"Arnold-Franchi, Mr. Josef",Mr,3rd class,Southampton,no deck,male,25.0,1,17.8,0
+"Arnold-Franchi, Mrs. Josef (Josefine Franchi)",Mrs,3rd class,Southampton,no deck,female,18.0,1,17.8,0
+"Aronsson, Mr. Ernst Axel Algot",Mr,3rd class,Southampton,no deck,male,24.0,0,7.78,0
+"Asim, Mr. Adola",Mr,3rd class,Southampton,no deck,male,35.0,0,7.05,0
+"Asplund, Master. Carl Edgar",Master,3rd class,Southampton,no deck,male,5.0,6,31.39,0
+"Asplund, Master. Clarence Gustaf Hugo",Master,3rd class,Southampton,no deck,male,9.0,6,31.39,0
+"Asplund, Master. Edvin Rojj Felix",Master,3rd class,Southampton,no deck,male,3.0,6,31.39,1
+"Asplund, Master. Filip Oscar",Master,3rd class,Southampton,no deck,male,13.0,6,31.39,0
+"Asplund, Miss. Lillian Gertrud",Miss,3rd class,Southampton,no deck,female,5.0,6,31.39,1
+"Asplund, Mr. Carl Oscar Vilhelm Gustafsson",Mr,3rd class,Southampton,no deck,male,40.0,6,31.39,0
+"Asplund, Mr. Johan Charles",Mr,3rd class,Southampton,no deck,male,23.0,0,7.8,1
+"Asplund, Mrs. Carl Oscar (Selma Augusta Emilia Johansson)",Mrs,3rd class,Southampton,no deck,female,38.0,6,31.39,1
+"Assaf Khalil, Mrs. Mariana ('Miriam')",Mrs,3rd class,Cherbourg,no deck,female,45.0,0,7.22,1
+"Assaf, Mr. Gerios",Mr,3rd class,Cherbourg,no deck,male,21.0,0,7.22,0
+"Assam, Mr. Ali",Mr,3rd class,Southampton,no deck,male,23.0,0,7.05,0
+"Attalah, Miss. Malake",Miss,3rd class,Cherbourg,no deck,female,17.0,0,14.46,0
+"Attalah, Mr. Sleiman",Mr,3rd class,Cherbourg,no deck,male,30.0,0,7.22,0
+"Augustsson, Mr. Albert",Mr,3rd class,Southampton,no deck,male,23.0,0,7.85,0
+"Ayoub, Miss. Banoura",Miss,3rd class,Cherbourg,no deck,female,13.0,0,7.23,1
+"Baccos, Mr. Raffull",Mr,3rd class,Cherbourg,no deck,male,20.0,0,7.22,0
+"Backstrom, Mr. Karl Alfred",Mr,3rd class,Southampton,no deck,male,32.0,1,15.85,0
+"Backstrom, Mrs. Karl Alfred (Maria Mathilda Gustafsson)",Mrs,3rd class,Southampton,no deck,female,33.0,3,15.85,1
+"Baclini, Miss. Eugenie",Miss,3rd class,Cherbourg,no deck,female,0.75,3,19.26,1
+"Baclini, Miss. Helene Barbara",Miss,3rd class,Cherbourg,no deck,female,0.75,3,19.26,1
+"Baclini, Miss. Marie Catherine",Miss,3rd class,Cherbourg,no deck,female,5.0,3,19.26,1
+"Baclini, Mrs. Solomon (Latifa Qurban)",Mrs,3rd class,Cherbourg,no deck,female,24.0,3,19.26,1
+"Badman, Miss. Emily Louisa",Miss,3rd class,Southampton,no deck,female,18.0,0,8.05,1
+"Badt, Mr. Mohamed",Mr,3rd class,Cherbourg,no deck,male,40.0,0,7.22,0
+"Balkic, Mr. Cerin",Mr,3rd class,Southampton,no deck,male,26.0,0,7.9,0
+"Barah, Mr. Hanna Assi",Mr,3rd class,Cherbourg,no deck,male,20.0,0,7.23,1
+"Barbara, Miss. Saiide",Miss,3rd class,Cherbourg,no deck,female,18.0,1,14.45,0
+"Barbara, Mrs. (Catherine David)",Mrs,3rd class,Cherbourg,no deck,female,45.0,1,14.45,0
+"Barry, Miss. Julia",Miss,3rd class,Queenstown,no deck,female,27.0,0,7.88,0
+"Barton, Mr. David John",Mr,3rd class,Southampton,no deck,male,22.0,0,8.05,0
+"Beavan, Mr. William Thomas",Mr,3rd class,Southampton,no deck,male,19.0,0,8.05,0
+"Bengtsson, Mr. John Viktor",Mr,3rd class,Southampton,no deck,male,26.0,0,7.78,0
+"Berglund, Mr. Karl Ivar Sven",Mr,3rd class,Southampton,no deck,male,22.0,0,9.35,0
+"Betros, Master. Seman",Master,3rd class,Cherbourg,no deck,male,28.0,0,7.23,0
+"Betros, Mr. Tannous",Mr,3rd class,Cherbourg,no deck,male,20.0,0,4.01,0
+"Bing, Mr. Lee",Mr,3rd class,Southampton,no deck,male,32.0,0,56.5,1
+"Birkeland, Mr. Hans Martin Monsen",Mr,3rd class,Southampton,no deck,male,21.0,0,7.78,0
+"Bjorklund, Mr. Ernst Herbert",Mr,3rd class,Southampton,no deck,male,18.0,0,7.75,0
+"Bostandyeff, Mr. Guentcho",Mr,3rd class,Southampton,no deck,male,26.0,0,7.9,0
+"Boulos, Master. Akar",Master,3rd class,Cherbourg,no deck,male,6.0,2,15.25,0
+"Boulos, Miss. Nourelain",Miss,3rd class,Cherbourg,no deck,female,9.0,2,15.25,0
+"Boulos, Mr. Hanna",Mr,3rd class,Cherbourg,no deck,male,28.0,0,7.22,0
+"Boulos, Mrs. Joseph (Sultana)",Mrs,3rd class,Cherbourg,no deck,female,28.0,2,15.25,0
+"Bourke, Miss. Mary",Miss,3rd class,Queenstown,no deck,female,28.0,2,7.75,0
+"Bourke, Mr. John",Mr,3rd class,Queenstown,no deck,male,40.0,2,15.5,0
+"Bourke, Mrs. John (Catherine)",Mrs,3rd class,Queenstown,no deck,female,32.0,2,15.5,0
+"Bowen, Mr. David John 'Dai'",Mr,3rd class,Southampton,no deck,male,21.0,0,16.1,0
+"Bradley, Miss. Bridget Delia",Miss,3rd class,Queenstown,no deck,female,22.0,0,7.72,1
+"Braf, Miss. Elin Ester Maria",Miss,3rd class,Southampton,no deck,female,20.0,0,7.85,0
+"Braund, Mr. Lewis Richard",Mr,3rd class,Southampton,no deck,male,29.0,1,7.05,0
+"Braund, Mr. Owen Harris",Mr,3rd class,Southampton,no deck,male,22.0,1,7.25,0
+"Brobeck, Mr. Karl Rudolf",Mr,3rd class,Southampton,no deck,male,22.0,0,7.8,0
+"Brocklebank, Mr. William Alfred",Mr,3rd class,Southampton,no deck,male,35.0,0,8.05,0
+"Buckley, Miss. Katherine",Miss,3rd class,Queenstown,no deck,female,18.5,0,7.28,0
+"Buckley, Mr. Daniel",Mr,3rd class,Queenstown,no deck,male,21.0,0,7.82,1
+"Burke, Mr. Jeremiah",Mr,3rd class,Queenstown,no deck,male,19.0,0,6.75,0
+"Burns, Miss. Mary Delia",Miss,3rd class,Queenstown,no deck,female,18.0,0,7.88,0
+"Cacic, Miss. Manda",Miss,3rd class,Southampton,no deck,female,21.0,0,8.66,0
+"Cacic, Miss. Marija",Miss,3rd class,Southampton,no deck,female,30.0,0,8.66,0
+"Cacic, Mr. Jego Grga",Mr,3rd class,Southampton,no deck,male,18.0,0,8.66,0
+"Cacic, Mr. Luka",Mr,3rd class,Southampton,no deck,male,38.0,0,8.66,0
+"Calic, Mr. Jovo",Mr,3rd class,Southampton,no deck,male,17.0,0,8.66,0
+"Calic, Mr. Petar",Mr,3rd class,Southampton,no deck,male,17.0,0,8.66,0
+"Canavan, Miss. Mary",Miss,3rd class,Queenstown,no deck,female,21.0,0,7.75,0
+"Canavan, Mr. Patrick",Mr,3rd class,Queenstown,no deck,male,21.0,0,7.75,0
+"Cann, Mr. Ernest Charles",Mr,3rd class,Southampton,no deck,male,21.0,0,8.05,0
+"Caram, Mr. Joseph",Mr,3rd class,Cherbourg,no deck,male,28.0,1,14.46,0
+"Caram, Mrs. Joseph (Maria Elias)",Mrs,3rd class,Cherbourg,no deck,female,28.0,1,14.46,0
+"Carlsson, Mr. August Sigfrid",Mr,3rd class,Southampton,no deck,male,28.0,0,7.8,0
+"Carlsson, Mr. Carl Robert",Mr,3rd class,Southampton,no deck,male,24.0,0,7.85,0
+"Carr, Miss. Helen 'Ellen'",Miss,3rd class,Queenstown,no deck,female,16.0,0,7.75,1
+"Carr, Miss. Jeannie",Miss,3rd class,Queenstown,no deck,female,37.0,0,7.75,0
+"Carver, Mr. Alfred John",Mr,3rd class,Southampton,no deck,male,28.0,0,7.25,0
+"Celotti, Mr. Francesco",Mr,3rd class,Southampton,no deck,male,24.0,0,8.05,0
+"Charters, Mr. David",Mr,3rd class,Queenstown,no deck,male,21.0,0,7.73,0
+"Chip, Mr. Chang",Mr,3rd class,Southampton,no deck,male,32.0,0,56.5,1
+"Christmann, Mr. Emil",Mr,3rd class,Southampton,no deck,male,29.0,0,8.05,0
+"Chronopoulos, Mr. Apostolos",Mr,3rd class,Cherbourg,no deck,male,26.0,1,14.45,0
+"Chronopoulos, Mr. Demetrios",Mr,3rd class,Cherbourg,no deck,male,18.0,1,14.45,0
+"Coelho, Mr. Domingos Fernandeo",Mr,3rd class,Southampton,no deck,male,20.0,0,7.05,0
+"Cohen, Mr. Gurshon 'Gus'",Mr,3rd class,Southampton,no deck,male,18.0,0,8.05,1
+"Colbert, Mr. Patrick",Mr,3rd class,Queenstown,no deck,male,24.0,0,7.25,0
+"Coleff, Mr. Peju",Mr,3rd class,Southampton,no deck,male,36.0,0,7.5,0
+"Coleff, Mr. Satio",Mr,3rd class,Southampton,no deck,male,24.0,0,7.5,0
+"Conlon, Mr. Thomas Henry",Mr,3rd class,Queenstown,no deck,male,31.0,0,7.73,0
+"Connaghton, Mr. Michael",Mr,3rd class,Queenstown,no deck,male,31.0,0,7.75,0
+"Connolly, Miss. Kate",Miss,3rd class,Queenstown,no deck,female,22.0,0,7.75,1
+"Connolly, Miss. Kate",Miss,3rd class,Queenstown,no deck,female,30.0,0,7.63,0
+"Connors, Mr. Patrick",Mr,3rd class,Queenstown,no deck,male,70.5,0,7.75,0
+"Cook, Mr. Jacob",Mr,3rd class,Southampton,no deck,male,43.0,0,8.05,0
+"Cor, Mr. Bartol",Mr,3rd class,Southampton,no deck,male,35.0,0,7.9,0
+"Cor, Mr. Ivan",Mr,3rd class,Southampton,no deck,male,27.0,0,7.9,0
+"Cor, Mr. Liudevit",Mr,3rd class,Southampton,no deck,male,19.0,0,7.9,0
+"Corn, Mr. Harry",Mr,3rd class,Southampton,no deck,male,30.0,0,8.05,0
+"Coutts, Master. Eden Leslie 'Neville'",Master,3rd class,Southampton,no deck,male,9.0,2,15.9,1
+"Coutts, Master. William Loch 'William'",Master,3rd class,Southampton,no deck,male,3.0,2,15.9,1
+"Coutts, Mrs. William (Winnie 'Minnie' Treanor)",Mrs,3rd class,Southampton,no deck,female,36.0,2,15.9,1
+"Coxon, Mr. Daniel",Mr,3rd class,Southampton,no deck,male,59.0,0,7.25,0
+"Crease, Mr. Ernest James",Mr,3rd class,Southampton,no deck,male,19.0,0,8.16,0
+"Cribb, Miss. Laura Alice",Miss,3rd class,Southampton,no deck,female,17.0,1,16.1,1
+"Cribb, Mr. John Hatfield",Mr,3rd class,Southampton,no deck,male,44.0,1,16.1,0
+"Culumovic, Mr. Jeso",Mr,3rd class,Southampton,no deck,male,17.0,0,8.66,0
+"Daher, Mr. Shedid",Mr,3rd class,Cherbourg,no deck,male,22.5,0,7.22,0
+"Dahl, Mr. Karl Edwart",Mr,3rd class,Southampton,no deck,male,45.0,0,8.05,1
+"Dahlberg, Miss. Gerda Ulrika",Miss,3rd class,Southampton,no deck,female,22.0,0,10.52,0
+"Dakic, Mr. Branko",Mr,3rd class,Southampton,no deck,male,19.0,0,10.17,0
+"Daly, Miss. Margaret Marcella 'Maggie'",Miss,3rd class,Queenstown,no deck,female,30.0,0,6.95,1
+"Daly, Mr. Eugene Patrick",Mr,3rd class,Queenstown,no deck,male,29.0,0,7.75,1
+"Danbom, Master. Gilbert Sigvard Emanuel",Master,3rd class,Southampton,no deck,male,0.33,2,14.4,0
+"Danbom, Mr. Ernst Gilbert",Mr,3rd class,Southampton,no deck,male,34.0,2,14.4,0
+"Danbom, Mrs. Ernst Gilbert (Anna Sigrid Maria Brogren)",Mrs,3rd class,Southampton,no deck,female,28.0,2,14.4,0
+"Danoff, Mr. Yoto",Mr,3rd class,Southampton,no deck,male,27.0,0,7.9,0
+"Dantcheff, Mr. Ristiu",Mr,3rd class,Southampton,no deck,male,25.0,0,7.9,0
+"Davies, Mr. Alfred J",Mr,3rd class,Southampton,no deck,male,24.0,2,24.15,0
+"Davies, Mr. Evan",Mr,3rd class,Southampton,no deck,male,22.0,0,8.05,0
+"Davies, Mr. John Samuel",Mr,3rd class,Southampton,no deck,male,21.0,2,24.15,0
+"Davies, Mr. Joseph",Mr,3rd class,Southampton,no deck,male,17.0,2,8.05,0
+"Davison, Mr. Thomas Henry",Mr,3rd class,Southampton,no deck,male,28.0,1,16.1,0
+"Davison, Mrs. Thomas Henry (Mary E Finck)",Mrs,3rd class,Southampton,no deck,female,28.0,1,16.1,1
+"de Messemaeker, Mr. Guillaume Joseph",Mr,3rd class,Southampton,no deck,male,36.5,1,17.4,1
+"de Messemaeker, Mrs. Guillaume Joseph (Emma)",Mrs,3rd class,Southampton,no deck,female,36.0,1,17.4,1
+"de Mulder, Mr. Theodore",Mr,3rd class,Southampton,no deck,male,30.0,0,9.5,1
+"de Pelsmaeker, Mr. Alfons",Mr,3rd class,Southampton,no deck,male,16.0,0,9.5,0
+"Dean, Master. Bertram Vere",Master,3rd class,Southampton,no deck,male,1.0,3,20.58,1
+"Dean, Miss. Elizabeth Gladys 'Millvina'",Miss,3rd class,Southampton,no deck,female,0.17,3,20.58,1
+"Dean, Mr. Bertram Frank",Mr,3rd class,Southampton,no deck,male,26.0,3,20.58,0
+"Dean, Mrs. Bertram (Eva Georgetta Light)",Mrs,3rd class,Southampton,no deck,female,33.0,3,20.58,1
+"Delalic, Mr. Redjo",Mr,3rd class,Southampton,no deck,male,25.0,0,7.9,0
+"Demetri, Mr. Marinko",Mr,3rd class,Southampton,no deck,male,28.0,0,7.9,0
+"Denkoff, Mr. Mitto",Mr,3rd class,Southampton,no deck,male,28.0,0,7.9,0
+"Dennis, Mr. Samuel",Mr,3rd class,Southampton,no deck,male,22.0,0,7.25,0
+"Dennis, Mr. William",Mr,3rd class,Southampton,no deck,male,36.0,0,7.25,0
+"Devaney, Miss. Margaret Delia",Miss,3rd class,Queenstown,no deck,female,19.0,0,7.88,1
+"Dika, Mr. Mirko",Mr,3rd class,Southampton,no deck,male,17.0,0,7.9,0
+"Dimic, Mr. Jovan",Mr,3rd class,Southampton,no deck,male,42.0,0,8.66,0
+"Dintcheff, Mr. Valtcho",Mr,3rd class,Southampton,no deck,male,43.0,0,7.9,0
+"Doharr, Mr. Tannous",Mr,3rd class,Cherbourg,no deck,male,28.0,0,7.23,0
+"Dooley, Mr. Patrick",Mr,3rd class,Queenstown,no deck,male,32.0,0,7.75,0
+"Dorking, Mr. Edward Arthur",Mr,3rd class,Southampton,no deck,male,19.0,0,8.05,1
+"Dowdell, Miss. Elizabeth",Miss,3rd class,Southampton,no deck,female,30.0,0,12.48,1
+"Doyle, Miss. Elizabeth",Miss,3rd class,Queenstown,no deck,female,24.0,0,7.75,0
+"Drapkin, Miss. Jennie",Miss,3rd class,Southampton,no deck,female,23.0,0,8.05,1
+"Drazenoic, Mr. Jozef",Mr,3rd class,Cherbourg,no deck,male,33.0,0,7.9,0
+"Duane, Mr. Frank",Mr,3rd class,Queenstown,no deck,male,65.0,0,7.75,0
+"Duquemin, Mr. Joseph",Mr,3rd class,Southampton,no deck,male,24.0,0,7.55,1
+"Dyker, Mr. Adolf Fredrik",Mr,3rd class,Southampton,no deck,male,23.0,1,13.9,0
+"Dyker, Mrs. Adolf Fredrik (Anna Elisabeth Judith Andersson)",Mrs,3rd class,Southampton,no deck,female,22.0,1,13.9,1
+"Edvardsson, Mr. Gustaf Hjalmar",Mr,3rd class,Southampton,no deck,male,18.0,0,7.78,0
+"Eklund, Mr. Hans Linus",Mr,3rd class,Southampton,no deck,male,16.0,0,7.78,0
+"Ekstrom, Mr. Johan",Mr,3rd class,Southampton,no deck,male,45.0,0,6.98,0
+"Elias, Mr. Dibo",Mr,3rd class,Cherbourg,no deck,male,28.0,0,7.22,0
+"Elias, Mr. Joseph",Mr,3rd class,Cherbourg,no deck,male,39.0,2,7.23,0
+"Elias, Mr. Joseph Jr",Mr,3rd class,Cherbourg,no deck,male,17.0,2,7.23,0
+"Elias, Mr. Tannous",Mr,3rd class,Cherbourg,no deck,male,15.0,2,7.23,0
+"Elsbury, Mr. William James",Mr,3rd class,Southampton,no deck,male,47.0,0,7.25,0
+"Emanuel, Miss. Virginia Ethel",Miss,3rd class,Southampton,no deck,female,5.0,0,12.48,1
+"Emir, Mr. Farred Chehab",Mr,3rd class,Cherbourg,no deck,male,28.0,0,7.22,0
+"Everett, Mr. Thomas James",Mr,3rd class,Southampton,no deck,male,40.5,0,15.1,0
+"Farrell, Mr. James",Mr,3rd class,Queenstown,no deck,male,40.5,0,7.75,0
+"Finoli, Mr. Luigi",Mr,3rd class,Southampton,no deck,male,28.0,0,7.05,1
+"Fischer, Mr. Eberhard Thelander",Mr,3rd class,Southampton,no deck,male,18.0,0,7.8,0
+"Fleming, Miss. Honora",Miss,3rd class,Queenstown,no deck,female,28.0,0,7.75,0
+"Flynn, Mr. James",Mr,3rd class,Queenstown,no deck,male,28.0,0,7.75,0
+"Flynn, Mr. John",Mr,3rd class,Queenstown,no deck,male,28.0,0,6.95,0
+"Foley, Mr. Joseph",Mr,3rd class,Queenstown,no deck,male,26.0,0,7.88,0
+"Foley, Mr. William",Mr,3rd class,Queenstown,no deck,male,28.0,0,7.75,0
+"Foo, Mr. Choong",Mr,3rd class,Southampton,no deck,male,28.0,0,56.5,1
+"Ford, Miss. Doolina Margaret 'Daisy'",Miss,3rd class,Southampton,no deck,female,21.0,4,34.38,0
+"Ford, Miss. Robina Maggie 'Ruby'",Miss,3rd class,Southampton,no deck,female,9.0,4,34.38,0
+"Ford, Mr. Arthur",Mr,3rd class,Southampton,no deck,male,28.0,0,8.05,0
+"Ford, Mr. Edward Watson",Mr,3rd class,Southampton,no deck,male,18.0,4,34.38,0
+"Ford, Mr. William Neal",Mr,3rd class,Southampton,no deck,male,16.0,4,34.38,0
+"Ford, Mrs. Edward (Margaret Ann Watson)",Mrs,3rd class,Southampton,no deck,female,48.0,4,34.38,0
+"Fox, Mr. Patrick",Mr,3rd class,Queenstown,no deck,male,28.0,0,7.75,0
+"Franklin, Mr. Charles (Charles Fardon)",Mr,3rd class,Southampton,no deck,male,28.0,0,7.25,0
+"Gallagher, Mr. Martin",Mr,3rd class,Queenstown,no deck,male,25.0,0,7.74,0
+"Garfirth, Mr. John",Mr,3rd class,Southampton,no deck,male,28.0,0,14.5,0
+"Gheorgheff, Mr. Stanio",Mr,3rd class,Cherbourg,no deck,male,28.0,0,7.9,0
+"Gilinski, Mr. Eliezer",Mr,3rd class,Southampton,no deck,male,22.0,0,8.05,0
+"Gilnagh, Miss. Katherine 'Katie'",Miss,3rd class,Queenstown,no deck,female,16.0,0,7.73,1
+"Glynn, Miss. Mary Agatha",Miss,3rd class,Queenstown,no deck,female,28.0,0,7.75,1
+"Goldsmith, Master. Frank John William 'Frankie'",Master,3rd class,Southampton,no deck,male,9.0,2,20.52,1
+"Goldsmith, Mr. Frank John",Mr,3rd class,Southampton,no deck,male,33.0,2,20.52,0
+"Goldsmith, Mr. Nathan",Mr,3rd class,Southampton,no deck,male,41.0,0,7.85,0
+"Goldsmith, Mrs. Frank John (Emily Alice Brown)",Mrs,3rd class,Southampton,no deck,female,31.0,2,20.52,1
+"Goncalves, Mr. Manuel Estanslas",Mr,3rd class,Southampton,no deck,male,38.0,0,7.05,0
+"Goodwin, Master. Harold Victor",Master,3rd class,Southampton,no deck,male,9.0,7,46.9,0
+"Goodwin, Master. Sidney Leonard",Master,3rd class,Southampton,no deck,male,1.0,7,46.9,0
+"Goodwin, Master. William Frederick",Master,3rd class,Southampton,no deck,male,11.0,7,46.9,0
+"Goodwin, Miss. Jessie Allis",Miss,3rd class,Southampton,no deck,female,10.0,7,46.9,0
+"Goodwin, Miss. Lillian Amy",Miss,3rd class,Southampton,no deck,female,16.0,7,46.9,0
+"Goodwin, Mr. Charles Edward",Mr,3rd class,Southampton,no deck,male,14.0,7,46.9,0
+"Goodwin, Mr. Charles Frederick",Mr,3rd class,Southampton,no deck,male,40.0,7,46.9,0
+"Goodwin, Mrs. Frederick (Augusta Tyler)",Mrs,3rd class,Southampton,no deck,female,43.0,7,46.9,0
+"Green, Mr. George Henry",Mr,3rd class,Southampton,no deck,male,51.0,0,8.05,0
+"Gronnestad, Mr. Daniel Danielsen",Mr,3rd class,Southampton,no deck,male,32.0,0,8.36,0
+"Guest, Mr. Robert",Mr,3rd class,Southampton,no deck,male,28.0,0,8.05,0
+"Gustafsson, Mr. Alfred Ossian",Mr,3rd class,Southampton,no deck,male,20.0,0,9.85,0
+"Gustafsson, Mr. Anders Vilhelm",Mr,3rd class,Southampton,no deck,male,37.0,2,7.92,0
+"Gustafsson, Mr. Johan Birger",Mr,3rd class,Southampton,no deck,male,28.0,2,7.92,0
+"Gustafsson, Mr. Karl Gideon",Mr,3rd class,Southampton,no deck,male,19.0,0,7.78,0
+"Haas, Miss. Aloisia",Miss,3rd class,Southampton,no deck,female,24.0,0,8.85,0
+"Hagardon, Miss. Kate",Miss,3rd class,Queenstown,no deck,female,17.0,0,7.73,0
+"Hagland, Mr. Ingvald Olai Olsen",Mr,3rd class,Southampton,no deck,male,28.0,1,19.97,0
+"Hagland, Mr. Konrad Mathias Reiersen",Mr,3rd class,Southampton,no deck,male,28.0,1,19.97,0
+"Hakkarainen, Mr. Pekka Pietari",Mr,3rd class,Southampton,no deck,male,28.0,1,15.85,0
+"Hakkarainen, Mrs. Pekka Pietari (Elin Matilda Dolck)",Mrs,3rd class,Southampton,no deck,female,24.0,1,15.85,1
+"Hampe, Mr. Leon",Mr,3rd class,Southampton,no deck,male,20.0,0,9.5,0
+"Hanna, Mr. Mansour",Mr,3rd class,Cherbourg,no deck,male,23.5,0,7.23,0
+"Hansen, Mr. Claus Peter",Mr,3rd class,Southampton,no deck,male,41.0,2,14.11,0
+"Hansen, Mr. Henrik Juul",Mr,3rd class,Southampton,no deck,male,26.0,1,7.85,0
+"Hansen, Mr. Henry Damsgaard",Mr,3rd class,Southampton,no deck,male,21.0,0,7.85,0
+"Hansen, Mrs. Claus Peter (Jennie L Howard)",Mrs,3rd class,Southampton,no deck,female,45.0,1,14.11,1
+"Harknett, Miss. Alice Phoebe",Miss,3rd class,Southampton,no deck,female,28.0,0,7.55,0
+"Harmer, Mr. Abraham (David Lishin)",Mr,3rd class,Southampton,no deck,male,25.0,0,7.25,0
+"Hart, Mr. Henry",Mr,3rd class,Queenstown,no deck,male,28.0,0,6.86,0
+"Hassan, Mr. Houssein G N",Mr,3rd class,Cherbourg,no deck,male,11.0,0,18.79,0
+"Healy, Miss. Hanora 'Nora'",Miss,3rd class,Queenstown,no deck,female,28.0,0,7.75,1
+"Hedman, Mr. Oskar Arvid",Mr,3rd class,Southampton,no deck,male,27.0,0,6.98,1
+"Hee, Mr. Ling",Mr,3rd class,Southampton,no deck,male,28.0,0,56.5,1
+"Hegarty, Miss. Hanora 'Nora'",Miss,3rd class,Queenstown,no deck,female,18.0,0,6.75,0
+"Heikkinen, Miss. Laina",Miss,3rd class,Southampton,no deck,female,26.0,0,7.92,1
+"Heininen, Miss. Wendla Maria",Miss,3rd class,Southampton,no deck,female,23.0,0,7.92,0
+"Hellstrom, Miss. Hilda Maria",Miss,3rd class,Southampton,no deck,female,22.0,0,8.96,1
+"Hendekovic, Mr. Ignjac",Mr,3rd class,Southampton,no deck,male,28.0,0,7.9,0
+"Henriksson, Miss. Jenny Lovisa",Miss,3rd class,Southampton,no deck,female,28.0,0,7.78,0
+"Henry, Miss. Delia",Miss,3rd class,Queenstown,no deck,female,28.0,0,7.75,0
+"Hirvonen, Miss. Hildur E",Miss,3rd class,Southampton,no deck,female,2.0,1,12.29,1
+"Hirvonen, Mrs. Alexander (Helga E Lindqvist)",Mrs,3rd class,Southampton,no deck,female,22.0,2,12.29,1
+"Holm, Mr. John Fredrik Alexander",Mr,3rd class,Southampton,no deck,male,43.0,0,6.45,0
+"Holthen, Mr. Johan Martin",Mr,3rd class,Southampton,no deck,male,28.0,0,22.52,0
+"Honkanen, Miss. Eliina",Miss,3rd class,Southampton,no deck,female,27.0,0,7.92,1
+"Horgan, Mr. John",Mr,3rd class,Queenstown,no deck,male,28.0,0,7.75,0
+"Howard, Miss. May Elizabeth",Miss,3rd class,Southampton,no deck,female,28.0,0,8.05,1
+"Humblen, Mr. Adolf Mathias Nicolai Olsen",Mr,3rd class,Southampton,deck F,male,42.0,0,7.65,0
+"Hyman, Mr. Abraham",Mr,3rd class,Southampton,no deck,male,28.0,0,7.89,1
+"Ibrahim Shawah, Mr. Yousseff",Mr,3rd class,Cherbourg,no deck,male,30.0,0,7.23,0
+"Ilieff, Mr. Ylio",Mr,3rd class,Southampton,no deck,male,28.0,0,7.9,0
+"Ilmakangas, Miss. Ida Livija",Miss,3rd class,Southampton,no deck,female,27.0,1,7.92,0
+"Ilmakangas, Miss. Pieta Sofia",Miss,3rd class,Southampton,no deck,female,25.0,1,7.92,0
+"Ivanoff, Mr. Kanio",Mr,3rd class,Southampton,no deck,male,28.0,0,7.9,0
+"Jalsevac, Mr. Ivan",Mr,3rd class,Cherbourg,no deck,male,29.0,0,7.9,1
+"Jansson, Mr. Carl Olof",Mr,3rd class,Southampton,no deck,male,21.0,0,7.8,1
+"Jardin, Mr. Jose Neto",Mr,3rd class,Southampton,no deck,male,28.0,0,7.05,0
+"Jensen, Mr. Hans Peder",Mr,3rd class,Southampton,no deck,male,20.0,0,7.85,0
+"Jensen, Mr. Niels Peder",Mr,3rd class,Southampton,no deck,male,48.0,0,7.85,0
+"Jensen, Mr. Svend Lauritz",Mr,3rd class,Southampton,no deck,male,17.0,1,7.05,0
+"Jermyn, Miss. Annie",Miss,3rd class,Queenstown,no deck,female,28.0,0,7.75,1
+"Johannesen-Bratthammer, Mr. Bernt",Mr,3rd class,Southampton,no deck,male,28.0,0,8.11,1
+"Johanson, Mr. Jakob Alfred",Mr,3rd class,Southampton,no deck,male,34.0,0,6.5,0
+"Johansson Palmquist, Mr. Oskar Leander",Mr,3rd class,Southampton,no deck,male,26.0,0,7.78,1
+"Johansson, Mr. Erik",Mr,3rd class,Southampton,no deck,male,22.0,0,7.8,0
+"Johansson, Mr. Gustaf Joel",Mr,3rd class,Southampton,no deck,male,33.0,0,8.65,0
+"Johansson, Mr. Karl Johan",Mr,3rd class,Southampton,no deck,male,31.0,0,7.78,0
+"Johansson, Mr. Nils",Mr,3rd class,Southampton,no deck,male,29.0,0,7.85,0
+"Johnson, Master. Harold Theodor",Master,3rd class,Southampton,no deck,male,4.0,2,11.13,1
+"Johnson, Miss. Eleanor Ileen",Miss,3rd class,Southampton,no deck,female,1.0,2,11.13,1
+"Johnson, Mr. Alfred",Mr,3rd class,Southampton,no deck,male,49.0,0,0.0,0
+"Johnson, Mr. Malkolm Joackim",Mr,3rd class,Southampton,no deck,male,33.0,0,7.78,0
+"Johnson, Mr. William Cahoone Jr",Mr,3rd class,Southampton,no deck,male,19.0,0,0.0,0
+"Johnson, Mrs. Oscar W (Elisabeth Vilhelmina Berg)",Mrs,3rd class,Southampton,no deck,female,27.0,2,11.13,1
+"Johnston, Master. William Arthur 'Willie'",Master,3rd class,Southampton,no deck,male,28.0,3,23.45,0
+"Johnston, Miss. Catherine Helen 'Carrie'",Miss,3rd class,Southampton,no deck,female,28.0,3,23.45,0
+"Johnston, Mr. Andrew G",Mr,3rd class,Southampton,no deck,male,28.0,3,23.45,0
+"Johnston, Mrs. Andrew G (Elizabeth 'Lily' Watson)",Mrs,3rd class,Southampton,no deck,female,28.0,3,23.45,0
+"Jonkoff, Mr. Lalio",Mr,3rd class,Southampton,no deck,male,23.0,0,7.9,0
+"Jonsson, Mr. Carl",Mr,3rd class,Southampton,no deck,male,32.0,0,7.85,1
+"Jonsson, Mr. Nils Hilding",Mr,3rd class,Southampton,no deck,male,27.0,0,7.85,0
+"Jussila, Miss. Katriina",Miss,3rd class,Southampton,no deck,female,20.0,1,9.82,0
+"Jussila, Miss. Mari Aina",Miss,3rd class,Southampton,no deck,female,21.0,1,9.82,0
+"Jussila, Mr. Eiriik",Mr,3rd class,Southampton,no deck,male,32.0,0,7.92,1
+"Kallio, Mr. Nikolai Erland",Mr,3rd class,Southampton,no deck,male,17.0,0,7.12,0
+"Kalvik, Mr. Johannes Halvorsen",Mr,3rd class,Southampton,no deck,male,21.0,0,8.43,0
+"Karaic, Mr. Milan",Mr,3rd class,Southampton,no deck,male,30.0,0,7.9,0
+"Karlsson, Mr. Einar Gervasius",Mr,3rd class,Southampton,no deck,male,21.0,0,7.8,1
+"Karlsson, Mr. Julius Konrad Eugen",Mr,3rd class,Southampton,no deck,male,33.0,0,7.85,0
+"Karlsson, Mr. Nils August",Mr,3rd class,Southampton,no deck,male,22.0,0,7.52,0
+"Karun, Miss. Manca",Miss,3rd class,Cherbourg,no deck,female,4.0,1,13.42,1
+"Karun, Mr. Franz",Mr,3rd class,Cherbourg,no deck,male,39.0,1,13.42,1
+"Kassem, Mr. Fared",Mr,3rd class,Cherbourg,no deck,male,28.0,0,7.23,0
+"Katavelas, Mr. Vassilios ('Catavelas Vassilios')",Mr,3rd class,Cherbourg,no deck,male,18.5,0,7.23,0
+"Keane, Mr. Andrew 'Andy'",Mr,3rd class,Queenstown,no deck,male,28.0,0,7.75,0
+"Keefe, Mr. Arthur",Mr,3rd class,Southampton,no deck,male,28.0,0,7.25,0
+"Kelly, Miss. Anna Katherine 'Annie Kate'",Miss,3rd class,Queenstown,no deck,female,28.0,0,7.75,1
+"Kelly, Miss. Mary",Miss,3rd class,Queenstown,no deck,female,28.0,0,7.75,1
+"Kelly, Mr. James",Mr,3rd class,Queenstown,no deck,male,34.5,0,7.83,0
+"Kelly, Mr. James",Mr,3rd class,Southampton,no deck,male,44.0,0,8.05,0
+"Kennedy, Mr. John",Mr,3rd class,Queenstown,no deck,male,28.0,0,7.75,1
+"Khalil, Mr. Betros",Mr,3rd class,Cherbourg,no deck,male,28.0,1,14.45,0
+"Khalil, Mrs. Betros (Zahie 'Maria' Elias)",Mrs,3rd class,Cherbourg,no deck,female,28.0,1,14.45,0
+"Kiernan, Mr. John",Mr,3rd class,Queenstown,no deck,male,28.0,1,7.75,0
+"Kiernan, Mr. Philip",Mr,3rd class,Queenstown,no deck,male,28.0,1,7.75,0
+"Kilgannon, Mr. Thomas J",Mr,3rd class,Queenstown,no deck,male,28.0,0,7.74,0
+"Kink, Miss. Maria",Miss,3rd class,Southampton,no deck,female,22.0,2,8.66,0
+"Kink, Mr. Vincenz",Mr,3rd class,Southampton,no deck,male,26.0,2,8.66,0
+"Kink-Heilmann, Miss. Luise Gretchen",Miss,3rd class,Southampton,no deck,female,4.0,2,22.02,1
+"Kink-Heilmann, Mr. Anton",Mr,3rd class,Southampton,no deck,male,29.0,4,22.02,1
+"Kink-Heilmann, Mrs. Anton (Luise Heilmann)",Mrs,3rd class,Southampton,no deck,female,26.0,2,22.02,1
+"Klasen, Miss. Gertrud Emilia",Miss,3rd class,Southampton,no deck,female,1.0,2,12.18,0
+"Klasen, Mr. Klas Albin",Mr,3rd class,Southampton,no deck,male,18.0,2,7.85,0
+"Klasen, Mrs. (Hulda Kristina Eugenia Lofqvist)",Mrs,3rd class,Southampton,no deck,female,36.0,2,12.18,0
+"Kraeff, Mr. Theodor",Mr,3rd class,Cherbourg,no deck,male,28.0,0,7.9,0
+"Krekorian, Mr. Neshan",Mr,3rd class,Cherbourg,deck F,male,25.0,0,7.23,1
+"Lahoud, Mr. Sarkis",Mr,3rd class,Cherbourg,no deck,male,28.0,0,7.22,0
+"Laitinen, Miss. Kristina Sofia",Miss,3rd class,Southampton,no deck,female,37.0,0,9.59,0
+"Laleff, Mr. Kristo",Mr,3rd class,Southampton,no deck,male,28.0,0,7.9,0
+"Lam, Mr. Ali",Mr,3rd class,Southampton,no deck,male,28.0,0,56.5,1
+"Lam, Mr. Len",Mr,3rd class,Southampton,no deck,male,28.0,0,56.5,0
+"Landergren, Miss. Aurora Adelia",Miss,3rd class,Southampton,no deck,female,22.0,0,7.25,1
+"Lane, Mr. Patrick",Mr,3rd class,Queenstown,no deck,male,28.0,0,7.75,0
+"Lang, Mr. Fang",Mr,3rd class,Southampton,no deck,male,26.0,0,56.5,1
+"Larsson, Mr. August Viktor",Mr,3rd class,Southampton,no deck,male,29.0,0,9.48,0
+"Larsson, Mr. Bengt Edvin",Mr,3rd class,Southampton,no deck,male,29.0,0,7.78,0
+"Larsson-Rondberg, Mr. Edvard A",Mr,3rd class,Southampton,no deck,male,22.0,0,7.78,0
+"Leeni, Mr. Fahim ('Philip Zenni')",Mr,3rd class,Cherbourg,no deck,male,22.0,0,7.22,1
+"Lefebre, Master. Henry Forbes",Master,3rd class,Southampton,no deck,male,28.0,4,25.47,0
+"Lefebre, Miss. Ida",Miss,3rd class,Southampton,no deck,female,28.0,4,25.47,0
+"Lefebre, Miss. Jeannie",Miss,3rd class,Southampton,no deck,female,28.0,4,25.47,0
+"Lefebre, Miss. Mathilde",Miss,3rd class,Southampton,no deck,female,28.0,4,25.47,0
+"Lefebre, Mrs. Frank (Frances)",Mrs,3rd class,Southampton,no deck,female,28.0,4,25.47,0
+"Leinonen, Mr. Antti Gustaf",Mr,3rd class,Southampton,no deck,male,32.0,0,7.92,0
+"Lemberopolous, Mr. Peter L",Mr,3rd class,Cherbourg,no deck,male,34.5,0,6.44,0
+"Lennon, Miss. Mary",Miss,3rd class,Queenstown,no deck,female,28.0,1,15.5,0
+"Lennon, Mr. Denis",Mr,3rd class,Queenstown,no deck,male,28.0,1,15.5,0
+"Leonard, Mr. Lionel",Mr,3rd class,Southampton,no deck,male,36.0,0,0.0,0
+"Lester, Mr. James",Mr,3rd class,Southampton,no deck,male,39.0,0,24.15,0
+"Lievens, Mr. Rene Aime",Mr,3rd class,Southampton,no deck,male,24.0,0,9.5,0
+"Lindahl, Miss. Agda Thorilda Viktoria",Miss,3rd class,Southampton,no deck,female,25.0,0,7.78,0
+"Lindblom, Miss. Augusta Charlotta",Miss,3rd class,Southampton,no deck,female,45.0,0,7.75,0
+"Lindell, Mr. Edvard Bengtsson",Mr,3rd class,Southampton,no deck,male,36.0,1,15.55,0
+"Lindell, Mrs. Edvard Bengtsson (Elin Gerda Persson)",Mrs,3rd class,Southampton,no deck,female,30.0,1,15.55,0
+"Lindqvist, Mr. Eino William",Mr,3rd class,Southampton,no deck,male,20.0,1,7.92,1
+"Linehan, Mr. Michael",Mr,3rd class,Queenstown,no deck,male,28.0,0,7.88,0
+"Ling, Mr. Lee",Mr,3rd class,Southampton,no deck,male,28.0,0,56.5,0
+"Lithman, Mr. Simon",Mr,3rd class,Southampton,no deck,male,28.0,0,7.55,0
+"Lobb, Mr. William Arthur",Mr,3rd class,Southampton,no deck,male,30.0,1,16.1,0
+"Lobb, Mrs. William Arthur (Cordelia K Stanlick)",Mrs,3rd class,Southampton,no deck,female,26.0,1,16.1,0
+"Lockyer, Mr. Edward",Mr,3rd class,Southampton,no deck,male,28.0,0,7.88,0
+"Lovell, Mr. John Hall ('Henry')",Mr,3rd class,Southampton,no deck,male,20.5,0,7.25,0
+"Lulic, Mr. Nikola",Mr,3rd class,Southampton,no deck,male,27.0,0,8.66,1
+"Lundahl, Mr. Johan Svensson",Mr,3rd class,Southampton,no deck,male,51.0,0,7.05,0
+"Lundin, Miss. Olga Elida",Miss,3rd class,Southampton,no deck,female,23.0,0,7.85,1
+"Lundstrom, Mr. Thure Edvin",Mr,3rd class,Southampton,no deck,male,32.0,0,7.58,1
+"Lyntakoff, Mr. Stanko",Mr,3rd class,Southampton,no deck,male,28.0,0,7.9,0
+"MacKay, Mr. George William",Mr,3rd class,Southampton,no deck,male,28.0,0,7.55,0
+"Madigan, Miss. Margaret 'Maggie'",Miss,3rd class,Queenstown,no deck,female,28.0,0,7.75,1
+"Madsen, Mr. Fridtjof Arne",Mr,3rd class,Southampton,no deck,male,24.0,0,7.14,1
+"Maenpaa, Mr. Matti Alexanteri",Mr,3rd class,Southampton,no deck,male,22.0,0,7.12,0
+"Mahon, Miss. Bridget Delia",Miss,3rd class,Queenstown,no deck,female,28.0,0,7.88,0
+"Mahon, Mr. John",Mr,3rd class,Queenstown,no deck,male,28.0,0,7.75,0
+"Maisner, Mr. Simon",Mr,3rd class,Southampton,no deck,male,28.0,0,8.05,0
+"Makinen, Mr. Kalle Edvard",Mr,3rd class,Southampton,no deck,male,29.0,0,7.92,0
+"Mamee, Mr. Hanna",Mr,3rd class,Cherbourg,no deck,male,28.0,0,7.23,1
+"Mangan, Miss. Mary",Miss,3rd class,Queenstown,no deck,female,30.5,0,7.75,0
+"Mannion, Miss. Margareth",Miss,3rd class,Queenstown,no deck,female,28.0,0,7.74,1
+"Mardirosian, Mr. Sarkis",Mr,3rd class,Cherbourg,deck F,male,28.0,0,7.23,0
+"Markoff, Mr. Marin",Mr,3rd class,Cherbourg,no deck,male,35.0,0,7.9,0
+"Markun, Mr. Johann",Mr,3rd class,Southampton,no deck,male,33.0,0,7.9,0
+"Masselmani, Mrs. Fatima",Mrs,3rd class,Cherbourg,no deck,female,28.0,0,7.22,1
+"Matinoff, Mr. Nicola",Mr,3rd class,Cherbourg,no deck,male,28.0,0,7.9,0
+"McCarthy, Miss. Catherine 'Katie'",Miss,3rd class,Queenstown,no deck,female,28.0,0,7.75,1
+"McCormack, Mr. Thomas Joseph",Mr,3rd class,Queenstown,no deck,male,28.0,0,7.75,1
+"McCoy, Miss. Agnes",Miss,3rd class,Queenstown,no deck,female,28.0,2,23.25,1
+"McCoy, Miss. Alicia",Miss,3rd class,Queenstown,no deck,female,28.0,2,23.25,1
+"McCoy, Mr. Bernard",Mr,3rd class,Queenstown,no deck,male,28.0,2,23.25,1
+"McDermott, Miss. Brigdet Delia",Miss,3rd class,Queenstown,no deck,female,28.0,0,7.79,1
+"McEvoy, Mr. Michael",Mr,3rd class,Queenstown,no deck,male,28.0,0,15.5,0
+"McGovern, Miss. Mary",Miss,3rd class,Queenstown,no deck,female,28.0,0,7.88,1
+"McGowan, Miss. Anna 'Annie'",Miss,3rd class,Queenstown,no deck,female,15.0,0,8.03,1
+"McGowan, Miss. Katherine",Miss,3rd class,Queenstown,no deck,female,35.0,0,7.75,0
+"McMahon, Mr. Martin",Mr,3rd class,Queenstown,no deck,male,28.0,0,7.75,0
+"McNamee, Mr. Neal",Mr,3rd class,Southampton,no deck,male,24.0,1,16.1,0
+"McNamee, Mrs. Neal (Eileen O'Leary)",Mrs,3rd class,Southampton,no deck,female,19.0,1,16.1,0
+"McNeill, Miss. Bridget",Miss,3rd class,Queenstown,no deck,female,28.0,0,7.75,0
+"Meanwell, Miss. (Marion Ogden)",Miss,3rd class,Southampton,no deck,female,28.0,0,8.05,0
+"Meek, Mrs. Thomas (Annie Louise Rowley)",Mrs,3rd class,Southampton,no deck,female,28.0,0,8.05,0
+"Meo, Mr. Alfonzo",Mr,3rd class,Southampton,no deck,male,55.5,0,8.05,0
+"Mernagh, Mr. Robert",Mr,3rd class,Queenstown,no deck,male,28.0,0,7.75,0
+"Midtsjo, Mr. Karl Albert",Mr,3rd class,Southampton,no deck,male,21.0,0,7.78,1
+"Miles, Mr. Frank",Mr,3rd class,Southampton,no deck,male,28.0,0,8.05,0
+"Mineff, Mr. Ivan",Mr,3rd class,Southampton,no deck,male,24.0,0,7.9,0
+"Minkoff, Mr. Lazar",Mr,3rd class,Southampton,no deck,male,21.0,0,7.9,0
+"Mionoff, Mr. Stoytcho",Mr,3rd class,Southampton,no deck,male,28.0,0,7.9,0
+"Mitkoff, Mr. Mito",Mr,3rd class,Southampton,no deck,male,28.0,0,7.9,0
+"Mockler, Miss. Helen Mary 'Ellie'",Miss,3rd class,Queenstown,no deck,female,28.0,0,7.88,1
+"Moen, Mr. Sigurd Hansen",Mr,3rd class,Southampton,deck F,male,25.0,0,7.65,0
+"Moor, Master. Meier",Master,3rd class,Southampton,deck E,male,6.0,1,12.48,1
+"Moor, Mrs. (Beila)",Mrs,3rd class,Southampton,deck E,female,27.0,1,12.48,1
+"Moore, Mr. Leonard Charles",Mr,3rd class,Southampton,no deck,male,28.0,0,8.05,0
+"Moran, Miss. Bertha",Miss,3rd class,Queenstown,no deck,female,28.0,1,24.15,1
+"Moran, Mr. Daniel J",Mr,3rd class,Queenstown,no deck,male,28.0,1,24.15,0
+"Moran, Mr. James",Mr,3rd class,Queenstown,no deck,male,28.0,0,8.46,0
+"Morley, Mr. William",Mr,3rd class,Southampton,no deck,male,34.0,0,8.05,0
+"Morrow, Mr. Thomas Rowan",Mr,3rd class,Queenstown,no deck,male,28.0,0,7.75,0
+"Moss, Mr. Albert Johan",Mr,3rd class,Southampton,no deck,male,28.0,0,7.78,1
+"Moubarek, Master. Gerios",Master,3rd class,Cherbourg,no deck,male,28.0,2,15.25,1
+"Moubarek, Master. Halim Gonios ('William George')",Master,3rd class,Cherbourg,no deck,male,28.0,2,15.25,1
+"Moubarek, Mrs. George (Omine 'Amenia' Alexander)",Mrs,3rd class,Cherbourg,no deck,female,28.0,2,15.25,1
+"Moussa, Mrs. (Mantoura Boulos)",Mrs,3rd class,Cherbourg,no deck,female,28.0,0,7.23,1
+"Moutal, Mr. Rahamin Haim",Mr,3rd class,Southampton,no deck,male,28.0,0,8.05,0
+"Mullens, Miss. Katherine 'Katie'",Miss,3rd class,Queenstown,no deck,female,28.0,0,7.73,1
+"Mulvihill, Miss. Bertha E",Miss,3rd class,Queenstown,no deck,female,24.0,0,7.75,1
+"Murdlin, Mr. Joseph",Mr,3rd class,Southampton,no deck,male,28.0,0,8.05,0
+"Murphy, Miss. Katherine 'Kate'",Miss,3rd class,Queenstown,no deck,female,28.0,1,15.5,1
+"Murphy, Miss. Margaret Jane",Miss,3rd class,Queenstown,no deck,female,28.0,1,15.5,1
+"Murphy, Miss. Nora",Miss,3rd class,Queenstown,no deck,female,28.0,0,15.5,1
+"Myhrman, Mr. Pehr Fabian Oliver Malkolm",Mr,3rd class,Southampton,no deck,male,18.0,0,7.75,0
+"Naidenoff, Mr. Penko",Mr,3rd class,Southampton,no deck,male,22.0,0,7.9,0
+"Najib, Miss. Adele Kiamie 'Jane'",Miss,3rd class,Cherbourg,no deck,female,15.0,0,7.22,1
+"Nakid, Miss. Maria ('Mary')",Miss,3rd class,Cherbourg,no deck,female,1.0,2,15.74,1
+"Nakid, Mr. Sahid",Mr,3rd class,Cherbourg,no deck,male,20.0,2,15.74,1
+"Nakid, Mrs. Said (Waika 'Mary' Mowad)",Mrs,3rd class,Cherbourg,no deck,female,19.0,2,15.74,1
+"Nancarrow, Mr. William Henry",Mr,3rd class,Southampton,no deck,male,33.0,0,8.05,0
+"Nankoff, Mr. Minko",Mr,3rd class,Southampton,no deck,male,28.0,0,7.9,0
+"Nasr, Mr. Mustafa",Mr,3rd class,Cherbourg,no deck,male,28.0,0,7.23,0
+"Naughton, Miss. Hannah",Miss,3rd class,Queenstown,no deck,female,28.0,0,7.75,0
+"Nenkoff, Mr. Christo",Mr,3rd class,Southampton,no deck,male,28.0,0,7.9,0
+"Nicola-Yarred, Master. Elias",Master,3rd class,Cherbourg,no deck,male,12.0,1,11.24,1
+"Nicola-Yarred, Miss. Jamila",Miss,3rd class,Cherbourg,no deck,female,14.0,1,11.24,1
+"Nieminen, Miss. Manta Josefina",Miss,3rd class,Southampton,no deck,female,29.0,0,7.92,0
+"Niklasson, Mr. Samuel",Mr,3rd class,Southampton,no deck,male,28.0,0,8.05,0
+"Nilsson, Miss. Berta Olivia",Miss,3rd class,Southampton,no deck,female,18.0,0,7.78,1
+"Nilsson, Miss. Helmina Josefina",Miss,3rd class,Southampton,no deck,female,26.0,0,7.85,1
+"Nilsson, Mr. August Ferdinand",Mr,3rd class,Southampton,no deck,male,21.0,0,7.85,0
+"Nirva, Mr. Iisakki Antino Aijo",Mr,3rd class,Southampton,no deck,male,41.0,0,7.12,0
+"Niskanen, Mr. Juha",Mr,3rd class,Southampton,no deck,male,39.0,0,7.92,1
+"Nosworthy, Mr. Richard Cater",Mr,3rd class,Southampton,no deck,male,21.0,0,7.8,0
+"Novel, Mr. Mansouer",Mr,3rd class,Cherbourg,no deck,male,28.5,0,7.23,0
+"Nysten, Miss. Anna Sofia",Miss,3rd class,Southampton,no deck,female,22.0,0,7.75,1
+"Nysveen, Mr. Johan Hansen",Mr,3rd class,Southampton,no deck,male,61.0,0,6.24,0
+"O'Brien, Mr. Thomas",Mr,3rd class,Queenstown,no deck,male,28.0,1,15.5,0
+"O'Brien, Mr. Timothy",Mr,3rd class,Queenstown,no deck,male,28.0,0,7.83,0
+"O'Brien, Mrs. Thomas (Johanna 'Hannah' Godfrey)",Mrs,3rd class,Queenstown,no deck,female,28.0,1,15.5,1
+"O'Connell, Mr. Patrick D",Mr,3rd class,Queenstown,no deck,male,28.0,0,7.73,0
+"O'Connor, Mr. Maurice",Mr,3rd class,Queenstown,no deck,male,28.0,0,7.75,0
+"O'Connor, Mr. Patrick",Mr,3rd class,Queenstown,no deck,male,28.0,0,7.75,0
+"Odahl, Mr. Nils Martin",Mr,3rd class,Southampton,no deck,male,23.0,0,9.22,0
+"O'Donoghue, Ms. Bridget",other,3rd class,Queenstown,no deck,female,28.0,0,7.75,0
+"O'Driscoll, Miss. Bridget",Miss,3rd class,Queenstown,no deck,female,28.0,0,7.75,1
+"O'Dwyer, Miss. Ellen 'Nellie'",Miss,3rd class,Queenstown,no deck,female,28.0,0,7.88,1
+"Ohman, Miss. Velin",Miss,3rd class,Southampton,no deck,female,22.0,0,7.78,1
+"O'Keefe, Mr. Patrick",Mr,3rd class,Queenstown,no deck,male,28.0,0,7.75,1
+"O'Leary, Miss. Hanora 'Norah'",Miss,3rd class,Queenstown,no deck,female,28.0,0,7.83,1
+"Olsen, Master. Artur Karl",Master,3rd class,Southampton,no deck,male,9.0,1,3.17,1
+"Olsen, Mr. Henry Margido",Mr,3rd class,Southampton,no deck,male,28.0,0,22.52,0
+"Olsen, Mr. Karl Siegwart Andreas",Mr,3rd class,Southampton,no deck,male,42.0,1,8.4,0
+"Olsen, Mr. Ole Martin",Mr,3rd class,Southampton,no deck,male,28.0,0,7.31,0
+"Olsson, Miss. Elina",Miss,3rd class,Southampton,no deck,female,31.0,0,7.85,0
+"Olsson, Mr. Nils Johan Goransson",Mr,3rd class,Southampton,no deck,male,28.0,0,7.85,0
+"Olsson, Mr. Oscar Wilhelm",Mr,3rd class,Southampton,no deck,male,32.0,0,7.78,1
+"Olsvigen, Mr. Thor Anderson",Mr,3rd class,Southampton,no deck,male,20.0,0,9.22,0
+"Oreskovic, Miss. Jelka",Miss,3rd class,Southampton,no deck,female,23.0,0,8.66,0
+"Oreskovic, Miss. Marija",Miss,3rd class,Southampton,no deck,female,20.0,0,8.66,0
+"Oreskovic, Mr. Luka",Mr,3rd class,Southampton,no deck,male,20.0,0,8.66,0
+"Osen, Mr. Olaf Elon",Mr,3rd class,Southampton,no deck,male,16.0,0,9.22,0
+"Osman, Mrs. Mara",Mrs,3rd class,Southampton,no deck,female,31.0,0,8.68,1
+"O'Sullivan, Miss. Bridget Mary",Miss,3rd class,Queenstown,no deck,female,28.0,0,7.63,0
+"Palsson, Master. Gosta Leonard",Master,3rd class,Southampton,no deck,male,2.0,4,21.08,0
+"Palsson, Master. Paul Folke",Master,3rd class,Southampton,no deck,male,6.0,4,21.08,0
+"Palsson, Miss. Stina Viola",Miss,3rd class,Southampton,no deck,female,3.0,4,21.08,0
+"Palsson, Miss. Torborg Danira",Miss,3rd class,Southampton,no deck,female,8.0,4,21.08,0
+"Palsson, Mrs. Nils (Alma Cornelia Berglund)",Mrs,3rd class,Southampton,no deck,female,29.0,4,21.08,0
+"Panula, Master. Eino Viljami",Master,3rd class,Southampton,no deck,male,1.0,5,39.69,0
+"Panula, Master. Juha Niilo",Master,3rd class,Southampton,no deck,male,7.0,5,39.69,0
+"Panula, Master. Urho Abraham",Master,3rd class,Southampton,no deck,male,2.0,5,39.69,0
+"Panula, Mr. Ernesti Arvid",Mr,3rd class,Southampton,no deck,male,16.0,5,39.69,0
+"Panula, Mr. Jaako Arnold",Mr,3rd class,Southampton,no deck,male,14.0,5,39.69,0
+"Panula, Mrs. Juha (Maria Emilia Ojala)",Mrs,3rd class,Southampton,no deck,female,41.0,5,39.69,0
+"Pasic, Mr. Jakob",Mr,3rd class,Southampton,no deck,male,21.0,0,8.66,0
+"Patchett, Mr. George",Mr,3rd class,Southampton,no deck,male,19.0,0,14.5,0
+"Paulner, Mr. Uscher",Mr,3rd class,Cherbourg,no deck,male,28.0,0,8.71,0
+"Pavlovic, Mr. Stefo",Mr,3rd class,Southampton,no deck,male,32.0,0,7.9,0
+"Peacock, Master. Alfred Edward",Master,3rd class,Southampton,no deck,male,0.75,2,13.78,0
+"Peacock, Miss. Treasteall",Miss,3rd class,Southampton,no deck,female,3.0,2,13.78,0
+"Peacock, Mrs. Benjamin (Edith Nile)",Mrs,3rd class,Southampton,no deck,female,26.0,2,13.78,0
+"Pearce, Mr. Ernest",Mr,3rd class,Southampton,no deck,male,28.0,0,7.0,0
+"Pedersen, Mr. Olaf",Mr,3rd class,Southampton,no deck,male,28.0,0,7.78,0
+"Peduzzi, Mr. Joseph",Mr,3rd class,Southampton,no deck,male,28.0,0,8.05,0
+"Pekoniemi, Mr. Edvard",Mr,3rd class,Southampton,no deck,male,21.0,0,7.92,0
+"Peltomaki, Mr. Nikolai Johannes",Mr,3rd class,Southampton,no deck,male,25.0,0,7.92,0
+"Perkin, Mr. John Henry",Mr,3rd class,Southampton,no deck,male,22.0,0,7.25,0
+"Persson, Mr. Ernst Ulrik",Mr,3rd class,Southampton,no deck,male,25.0,1,7.78,1
+"Peter, Master. Michael J",Master,3rd class,Cherbourg,no deck,male,28.0,2,22.36,1
+"Peter, Miss. Anna",Miss,3rd class,Cherbourg,deck F,female,28.0,2,22.36,1
+"Peter, Mrs. Catherine (Catherine Rizk)",Mrs,3rd class,Cherbourg,no deck,female,28.0,2,22.36,1
+"Peters, Miss. Katie",Miss,3rd class,Queenstown,no deck,female,28.0,0,8.14,0
+"Petersen, Mr. Marius",Mr,3rd class,Southampton,no deck,male,24.0,0,8.05,0
+"Petranec, Miss. Matilda",Miss,3rd class,Southampton,no deck,female,28.0,0,7.9,0
+"Petroff, Mr. Nedelio",Mr,3rd class,Southampton,no deck,male,19.0,0,7.9,0
+"Petroff, Mr. Pastcho ('Pentcho')",Mr,3rd class,Southampton,no deck,male,28.0,0,7.9,0
+"Petterson, Mr. Johan Emil",Mr,3rd class,Southampton,no deck,male,25.0,1,7.78,0
+"Pettersson, Miss. Ellen Natalia",Miss,3rd class,Southampton,no deck,female,18.0,0,7.78,0
+"Pickard, Mr. Berk (Berk Trembisky)",Mr,3rd class,Southampton,deck E,male,32.0,0,8.05,1
+"Plotcharsky, Mr. Vasil",Mr,3rd class,Southampton,no deck,male,28.0,0,7.9,0
+"Pokrnic, Mr. Mate",Mr,3rd class,Southampton,no deck,male,17.0,0,8.66,0
+"Pokrnic, Mr. Tome",Mr,3rd class,Southampton,no deck,male,24.0,0,8.66,0
+"Radeff, Mr. Alexander",Mr,3rd class,Southampton,no deck,male,28.0,0,7.9,0
+"Rasmussen, Mrs. (Lena Jacobsen Solvang)",Mrs,3rd class,Southampton,no deck,female,28.0,0,8.11,0
+"Razi, Mr. Raihed",Mr,3rd class,Cherbourg,no deck,male,28.0,0,7.23,0
+"Reed, Mr. James George",Mr,3rd class,Southampton,no deck,male,28.0,0,7.25,0
+"Rekic, Mr. Tido",Mr,3rd class,Southampton,no deck,male,38.0,0,7.9,0
+"Reynolds, Mr. Harold J",Mr,3rd class,Southampton,no deck,male,21.0,0,8.05,0
+"Rice, Master. Albert",Master,3rd class,Queenstown,no deck,male,10.0,5,29.12,0
+"Rice, Master. Arthur",Master,3rd class,Queenstown,no deck,male,4.0,5,29.12,0
+"Rice, Master. Eric",Master,3rd class,Queenstown,no deck,male,7.0,5,29.12,0
+"Rice, Master. Eugene",Master,3rd class,Queenstown,no deck,male,2.0,5,29.12,0
+"Rice, Master. George Hugh",Master,3rd class,Queenstown,no deck,male,8.0,5,29.12,0
+"Rice, Mrs. William (Margaret Norton)",Mrs,3rd class,Queenstown,no deck,female,39.0,5,29.12,0
+"Riihivouri, Miss. Susanna Juhantytar 'Sanni'",Miss,3rd class,Southampton,no deck,female,22.0,0,39.69,0
+"Rintamaki, Mr. Matti",Mr,3rd class,Southampton,no deck,male,35.0,0,7.12,0
+"Riordan, Miss. Johanna 'Hannah'",Miss,3rd class,Queenstown,no deck,female,28.0,0,7.72,1
+"Risien, Mr. Samuel Beard",Mr,3rd class,Southampton,no deck,male,28.0,0,14.5,0
+"Risien, Mrs. Samuel (Emma)",Mrs,3rd class,Southampton,no deck,female,28.0,0,14.5,0
+"Robins, Mr. Alexander A",Mr,3rd class,Southampton,no deck,male,50.0,1,14.5,0
+"Robins, Mrs. Alexander A (Grace Charity Laury)",Mrs,3rd class,Southampton,no deck,female,47.0,1,14.5,0
+"Rogers, Mr. William John",Mr,3rd class,Southampton,no deck,male,28.0,0,8.05,0
+"Rommetvedt, Mr. Knud Paust",Mr,3rd class,Southampton,no deck,male,28.0,0,7.78,0
+"Rosblom, Miss. Salli Helena",Miss,3rd class,Southampton,no deck,female,2.0,2,20.21,0
+"Rosblom, Mr. Viktor Richard",Mr,3rd class,Southampton,no deck,male,18.0,2,20.21,0
+"Rosblom, Mrs. Viktor (Helena Wilhelmina)",Mrs,3rd class,Southampton,no deck,female,41.0,2,20.21,0
+"Roth, Miss. Sarah A",Miss,3rd class,Southampton,no deck,female,28.0,0,8.05,1
+"Rouse, Mr. Richard Henry",Mr,3rd class,Southampton,no deck,male,50.0,0,8.05,0
+"Rush, Mr. Alfred George John",Mr,3rd class,Southampton,no deck,male,16.0,0,8.05,0
+"Ryan, Mr. Edward",Mr,3rd class,Queenstown,no deck,male,28.0,0,7.75,1
+"Ryan, Mr. Patrick",Mr,3rd class,Queenstown,no deck,male,28.0,0,24.15,0
+"Saad, Mr. Amin",Mr,3rd class,Cherbourg,no deck,male,28.0,0,7.23,0
+"Saad, Mr. Khalil",Mr,3rd class,Cherbourg,no deck,male,25.0,0,7.22,0
+"Saade, Mr. Jean Nassr",Mr,3rd class,Cherbourg,no deck,male,28.0,0,7.22,0
+"Sadlier, Mr. Matthew",Mr,3rd class,Queenstown,no deck,male,28.0,0,7.73,0
+"Sadowitz, Mr. Harry",Mr,3rd class,Southampton,no deck,male,28.0,0,7.58,0
+"Saether, Mr. Simon Sivertsen",Mr,3rd class,Southampton,no deck,male,38.5,0,7.25,0
+"Sage, Master. Thomas Henry",Master,3rd class,Southampton,no deck,male,28.0,10,69.55,0
+"Sage, Master. William Henry",Master,3rd class,Southampton,no deck,male,14.5,10,69.55,0
+"Sage, Miss. Ada",Miss,3rd class,Southampton,no deck,female,28.0,10,69.55,0
+"Sage, Miss. Constance Gladys",Miss,3rd class,Southampton,no deck,female,28.0,10,69.55,0
+"Sage, Miss. Dorothy Edith 'Dolly'",Miss,3rd class,Southampton,no deck,female,28.0,10,69.55,0
+"Sage, Miss. Stella Anna",Miss,3rd class,Southampton,no deck,female,28.0,10,69.55,0
+"Sage, Mr. Douglas Bullen",Mr,3rd class,Southampton,no deck,male,28.0,10,69.55,0
+"Sage, Mr. Frederick",Mr,3rd class,Southampton,no deck,male,28.0,10,69.55,0
+"Sage, Mr. George John Jr",Mr,3rd class,Southampton,no deck,male,28.0,10,69.55,0
+"Sage, Mr. John George",Mr,3rd class,Southampton,no deck,male,28.0,10,69.55,0
+"Sage, Mrs. John (Annie Bullen)",Mrs,3rd class,Southampton,no deck,female,28.0,10,69.55,0
+"Salander, Mr. Karl Johan",Mr,3rd class,Southampton,no deck,male,24.0,0,9.32,0
+"Salkjelsvik, Miss. Anna Kristine",Miss,3rd class,Southampton,no deck,female,21.0,0,7.65,1
+"Salonen, Mr. Johan Werner",Mr,3rd class,Southampton,no deck,male,39.0,0,7.92,0
+"Samaan, Mr. Elias",Mr,3rd class,Cherbourg,no deck,male,28.0,2,21.68,0
+"Samaan, Mr. Hanna",Mr,3rd class,Cherbourg,no deck,male,28.0,2,21.68,0
+"Samaan, Mr. Youssef",Mr,3rd class,Cherbourg,no deck,male,28.0,2,21.68,0
+"Sandstrom, Miss. Beatrice Irene",Miss,3rd class,Southampton,deck G,female,1.0,2,16.7,1
+"Sandstrom, Mrs. Hjalmar (Agnes Charlotta Bengtsson)",Mrs,3rd class,Southampton,deck G,female,24.0,2,16.7,1
+"Sandstrom, Miss. Marguerite Rut",Miss,3rd class,Southampton,deck G,female,4.0,2,16.7,1
+"Sap, Mr. Julius",Mr,3rd class,Southampton,no deck,male,25.0,0,9.5,1
+"Saundercock, Mr. William Henry",Mr,3rd class,Southampton,no deck,male,20.0,0,8.05,0
+"Sawyer, Mr. Frederick Charles",Mr,3rd class,Southampton,no deck,male,24.5,0,8.05,0
+"Scanlan, Mr. James",Mr,3rd class,Queenstown,no deck,male,28.0,0,7.72,0
+"Sdycoff, Mr. Todor",Mr,3rd class,Southampton,no deck,male,28.0,0,7.9,0
+"Shaughnessy, Mr. Patrick",Mr,3rd class,Queenstown,no deck,male,28.0,0,7.75,0
+"Sheerlinck, Mr. Jan Baptist",Mr,3rd class,Southampton,no deck,male,29.0,0,9.5,1
+"Shellard, Mr. Frederick William",Mr,3rd class,Southampton,no deck,male,28.0,0,15.1,0
+"Shine, Miss. Ellen Natalia",Miss,3rd class,Queenstown,no deck,female,28.0,0,7.78,1
+"Shorney, Mr. Charles Joseph",Mr,3rd class,Southampton,no deck,male,28.0,0,8.05,0
+"Simmons, Mr. John",Mr,3rd class,Southampton,no deck,male,28.0,0,8.05,0
+"Sirayanian, Mr. Orsen",Mr,3rd class,Cherbourg,no deck,male,22.0,0,7.23,0
+"Sirota, Mr. Maurice",Mr,3rd class,Southampton,no deck,male,28.0,0,8.05,0
+"Sivic, Mr. Husein",Mr,3rd class,Southampton,no deck,male,40.0,0,7.9,0
+"Sivola, Mr. Antti Wilhelm",Mr,3rd class,Southampton,no deck,male,21.0,0,7.92,0
+"Sjoblom, Miss. Anna Sofia",Miss,3rd class,Southampton,no deck,female,18.0,0,7.5,1
+"Skoog, Master. Harald",Master,3rd class,Southampton,no deck,male,4.0,5,27.9,0
+"Skoog, Master. Karl Thorsten",Master,3rd class,Southampton,no deck,male,10.0,5,27.9,0
+"Skoog, Miss. Mabel",Miss,3rd class,Southampton,no deck,female,9.0,5,27.9,0
+"Skoog, Miss. Margit Elizabeth",Miss,3rd class,Southampton,no deck,female,2.0,5,27.9,0
+"Skoog, Mr. Wilhelm",Mr,3rd class,Southampton,no deck,male,40.0,5,27.9,0
+"Skoog, Mrs. William (Anna Bernhardina Karlsson)",Mrs,3rd class,Southampton,no deck,female,45.0,5,27.9,0
+"Slabenoff, Mr. Petco",Mr,3rd class,Southampton,no deck,male,28.0,0,7.9,0
+"Slocovski, Mr. Selman Francis",Mr,3rd class,Southampton,no deck,male,28.0,0,8.05,0
+"Smiljanic, Mr. Mile",Mr,3rd class,Southampton,no deck,male,28.0,0,8.66,0
+"Smith, Mr. Thomas",Mr,3rd class,Queenstown,no deck,male,28.0,0,7.75,0
+"Smyth, Miss. Julia",Miss,3rd class,Queenstown,no deck,female,28.0,0,7.73,1
+"Soholt, Mr. Peter Andreas Lauritz Andersen",Mr,3rd class,Southampton,deck F,male,19.0,0,7.65,0
+"Somerton, Mr. Francis William",Mr,3rd class,Southampton,no deck,male,30.0,0,8.05,0
+"Spector, Mr. Woolf",Mr,3rd class,Southampton,no deck,male,28.0,0,8.05,0
+"Spinner, Mr. Henry John",Mr,3rd class,Southampton,no deck,male,32.0,0,8.05,0
+"Staneff, Mr. Ivan",Mr,3rd class,Southampton,no deck,male,28.0,0,7.9,0
+"Stankovic, Mr. Ivan",Mr,3rd class,Cherbourg,no deck,male,33.0,0,8.66,0
+"Stanley, Miss. Amy Zillah Elsie",Miss,3rd class,Southampton,no deck,female,23.0,0,7.55,1
+"Stanley, Mr. Edward Roland",Mr,3rd class,Southampton,no deck,male,21.0,0,8.05,0
+"Storey, Mr. Thomas",Mr,3rd class,Southampton,no deck,male,60.5,0,14.45,0
+"Stoytcheff, Mr. Ilia",Mr,3rd class,Southampton,no deck,male,19.0,0,7.9,0
+"Strandberg, Miss. Ida Sofia",Miss,3rd class,Southampton,no deck,female,22.0,0,9.84,0
+"Stranden, Mr. Juho",Mr,3rd class,Southampton,no deck,male,31.0,0,7.92,1
+"Strilic, Mr. Ivan",Mr,3rd class,Southampton,no deck,male,27.0,0,8.66,0
+"Strom, Miss. Telma Matilda",Miss,3rd class,Southampton,deck G,female,2.0,1,10.46,0
+"Strom, Mrs. Wilhelm (Elna Matilda Persson)",Mrs,3rd class,Southampton,deck G,female,29.0,2,10.46,0
+"Sunderland, Mr. Victor Francis",Mr,3rd class,Southampton,no deck,male,16.0,0,8.05,1
+"Sundman, Mr. Johan Julian",Mr,3rd class,Southampton,no deck,male,44.0,0,7.92,1
+"Sutehall, Mr. Henry Jr",Mr,3rd class,Southampton,no deck,male,25.0,0,7.05,0
+"Svensson, Mr. Johan",Mr,3rd class,Southampton,no deck,male,74.0,0,7.78,0
+"Svensson, Mr. Johan Cervin",Mr,3rd class,Southampton,no deck,male,14.0,0,9.22,1
+"Svensson, Mr. Olof",Mr,3rd class,Southampton,no deck,male,24.0,0,7.8,0
+"Tenglin, Mr. Gunnar Isidor",Mr,3rd class,Southampton,no deck,male,25.0,0,7.8,1
+"Theobald, Mr. Thomas Leonard",Mr,3rd class,Southampton,no deck,male,34.0,0,8.05,0
+"Thomas, Master. Assad Alexander",Master,3rd class,Cherbourg,no deck,male,0.42,1,8.52,1
+"Thomas, Mr. Charles P",Mr,3rd class,Cherbourg,no deck,male,28.0,1,6.44,0
+"Thomas, Mr. John",Mr,3rd class,Cherbourg,no deck,male,28.0,0,6.44,0
+"Thomas, Mr. Tannous",Mr,3rd class,Cherbourg,no deck,male,28.0,0,7.22,0
+"Thomas, Mrs. Alexander (Thamine 'Thelma')",Mrs,3rd class,Cherbourg,no deck,female,16.0,2,8.52,1
+"Thomson, Mr. Alexander Morrison",Mr,3rd class,Southampton,no deck,male,28.0,0,8.05,0
+"Thorneycroft, Mr. Percival",Mr,3rd class,Southampton,no deck,male,28.0,1,16.1,0
+"Thorneycroft, Mrs. Percival (Florence Kate White)",Mrs,3rd class,Southampton,no deck,female,28.0,1,16.1,1
+"Tikkanen, Mr. Juho",Mr,3rd class,Southampton,no deck,male,32.0,0,7.92,0
+"Tobin, Mr. Roger",Mr,3rd class,Queenstown,deck F,male,28.0,0,7.75,0
+"Todoroff, Mr. Lalio",Mr,3rd class,Southampton,no deck,male,28.0,0,7.9,0
+"Tomlin, Mr. Ernest Portage",Mr,3rd class,Southampton,no deck,male,30.5,0,8.05,0
+"Torber, Mr. Ernst William",Mr,3rd class,Southampton,no deck,male,44.0,0,8.05,0
+"Torfa, Mr. Assad",Mr,3rd class,Cherbourg,no deck,male,28.0,0,7.23,0
+"Tornquist, Mr. William Henry",Mr,3rd class,Southampton,no deck,male,25.0,0,0.0,1
+"Toufik, Mr. Nakli",Mr,3rd class,Cherbourg,no deck,male,28.0,0,7.23,0
+"Touma, Master. Georges Youssef",Master,3rd class,Cherbourg,no deck,male,7.0,2,15.25,1
+"Touma, Miss. Maria Youssef",Miss,3rd class,Cherbourg,no deck,female,9.0,2,15.25,1
+"Touma, Mrs. Darwis (Hanne Youssef Razi)",Mrs,3rd class,Cherbourg,no deck,female,29.0,2,15.25,1
+"Turcin, Mr. Stjepan",Mr,3rd class,Southampton,no deck,male,36.0,0,7.9,0
+"Turja, Miss. Anna Sofia",Miss,3rd class,Southampton,no deck,female,18.0,0,9.84,1
+"Turkula, Mrs. (Hedwig)",Mrs,3rd class,Southampton,no deck,female,63.0,0,9.59,1
+"van Billiard, Master. James William",Master,3rd class,Southampton,no deck,male,28.0,2,14.5,0
+"van Billiard, Master. Walter John",Master,3rd class,Southampton,no deck,male,11.5,2,14.5,0
+"van Billiard, Mr. Austin Blyler",Mr,3rd class,Southampton,no deck,male,40.5,2,14.5,0
+"Van Impe, Miss. Catharina",Miss,3rd class,Southampton,no deck,female,10.0,2,24.15,0
+"Van Impe, Mr. Jean Baptiste",Mr,3rd class,Southampton,no deck,male,36.0,2,24.15,0
+"Van Impe, Mrs. Jean Baptiste (Rosalie Paula Govaert)",Mrs,3rd class,Southampton,no deck,female,30.0,2,24.15,0
+"van Melkebeke, Mr. Philemon",Mr,3rd class,Southampton,no deck,male,28.0,0,9.5,0
+"Vande Velde, Mr. Johannes Joseph",Mr,3rd class,Southampton,no deck,male,33.0,0,9.5,0
+"Vande Walle, Mr. Nestor Cyriel",Mr,3rd class,Southampton,no deck,male,28.0,0,9.5,0
+"Vanden Steen, Mr. Leo Peter",Mr,3rd class,Southampton,no deck,male,28.0,0,9.5,0
+"Vander Cruyssen, Mr. Victor",Mr,3rd class,Southampton,no deck,male,47.0,0,9.0,0
+"Vander Planke, Miss. Augusta Maria",Miss,3rd class,Southampton,no deck,female,18.0,2,18.0,0
+"Vander Planke, Mr. Julius",Mr,3rd class,Southampton,no deck,male,31.0,3,18.0,0
+"Vander Planke, Mr. Leo Edmondus",Mr,3rd class,Southampton,no deck,male,16.0,2,18.0,0
+"Vander Planke, Mrs. Julius (Emelia Maria Vandemoortele)",Mrs,3rd class,Southampton,no deck,female,31.0,1,18.0,0
+"Vartanian, Mr. David",Mr,3rd class,Cherbourg,no deck,male,22.0,0,7.22,1
+"Vendel, Mr. Olof Edvin",Mr,3rd class,Southampton,no deck,male,20.0,0,7.85,0
+"Vestrom, Miss. Hulda Amanda Adolfina",Miss,3rd class,Southampton,no deck,female,14.0,0,7.85,0
+"Vovk, Mr. Janko",Mr,3rd class,Southampton,no deck,male,22.0,0,7.9,0
+"Waelens, Mr. Achille",Mr,3rd class,Southampton,no deck,male,22.0,0,9.0,0
+"Ware, Mr. Frederick",Mr,3rd class,Southampton,no deck,male,28.0,0,8.05,0
+"Warren, Mr. Charles William",Mr,3rd class,Southampton,no deck,male,28.0,0,7.55,0
+"Webber, Mr. James",Mr,3rd class,Southampton,no deck,male,28.0,0,8.05,0
+"Wenzel, Mr. Linhart",Mr,3rd class,Southampton,no deck,male,32.5,0,9.5,0
+"Whabee, Mrs. George Joseph (Shawneene Abi-Saab)",Mrs,3rd class,Cherbourg,no deck,female,38.0,0,7.23,1
+"Widegren, Mr. Carl/Charles Peter",Mr,3rd class,Southampton,no deck,male,51.0,0,7.75,0
+"Wiklund, Mr. Jakob Alfred",Mr,3rd class,Southampton,no deck,male,18.0,1,6.5,0
+"Wiklund, Mr. Karl Johan",Mr,3rd class,Southampton,no deck,male,21.0,1,6.5,0
+"Wilkes, Mrs. James (Ellen Needs)",Mrs,3rd class,Southampton,no deck,female,47.0,1,7.0,1
+"Willer, Mr. Aaron ('Abi Weller')",Mr,3rd class,Southampton,no deck,male,28.0,0,8.71,0
+"Willey, Mr. Edward",Mr,3rd class,Southampton,no deck,male,28.0,0,7.55,0
+"Williams, Mr. Howard Hugh 'Harry'",Mr,3rd class,Southampton,no deck,male,28.0,0,8.05,0
+"Williams, Mr. Leslie",Mr,3rd class,Southampton,no deck,male,28.5,0,16.1,0
+"Windelov, Mr. Einar",Mr,3rd class,Southampton,no deck,male,21.0,0,7.25,0
+"Wirz, Mr. Albert",Mr,3rd class,Southampton,no deck,male,27.0,0,8.66,0
+"Wiseman, Mr. Phillippe",Mr,3rd class,Southampton,no deck,male,28.0,0,7.25,0
+"Wittevrongel, Mr. Camille",Mr,3rd class,Southampton,no deck,male,36.0,0,9.5,0
+"Yasbeck, Mr. Antoni",Mr,3rd class,Cherbourg,no deck,male,27.0,1,14.45,0
+"Yasbeck, Mrs. Antoni (Selini Alexander)",Mrs,3rd class,Cherbourg,no deck,female,15.0,1,14.45,1
+"Youseff, Mr. Gerious",Mr,3rd class,Cherbourg,no deck,male,45.5,0,7.22,0
+"Yousif, Mr. Wazli",Mr,3rd class,Cherbourg,no deck,male,28.0,0,7.22,0
+"Yousseff, Mr. Gerious",Mr,3rd class,Cherbourg,no deck,male,28.0,0,14.46,0
+"Zabour, Miss. Hileni",Miss,3rd class,Cherbourg,no deck,female,14.5,1,14.45,0
+"Zabour, Miss. Thamine",Miss,3rd class,Cherbourg,no deck,female,28.0,1,14.45,0
+"Zakarian, Mr. Mapriededer",Mr,3rd class,Cherbourg,no deck,male,26.5,0,7.22,0
+"Zakarian, Mr. Ortin",Mr,3rd class,Cherbourg,no deck,male,27.0,0,7.22,0
+"Zimmerman, Mr. Leo",Mr,3rd class,Southampton,no deck,male,29.0,0,7.88,0

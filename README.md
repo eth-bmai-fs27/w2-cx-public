@@ -9,4 +9,5 @@ The notebooks open in Google Colab from the course website: https://eth-bmai-fs2
 |---|---|
 | `meeting/` | How does the meeting end? Classification: a robot reads two numbers and bets on four endings |
 | `shell-game/` | Train a robot to think: reinforcement learning with verifiable rewards on a game with three cups |
+| `titanic/` | The Titanic, a number for every word: a robot reads a line of the passenger list, words and numbers, and bets on who survived (embeddings) |
 | `weather-robot/` | Train your own language model: a robot that speaks six words about the weather |
