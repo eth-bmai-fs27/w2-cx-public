@@ -1,0 +1,6 @@
+# w2-cx-public
+
+Coding exercises of weekend 2 of the ETH Zurich CAS "Building ML/AI Applications" (BMAI), spring 2027:
+26 and 27 February 2027, "Large Language Models and Their Applications in AI".
+
+The notebooks open in Google Colab from the course website: https://eth-bmai-fs27.github.io/BMAI-PAGE/#/weekend/we2
