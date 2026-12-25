@@ -8,4 +8,5 @@ The notebooks open in Google Colab from the course website: https://eth-bmai-fs2
 | Folder | Exercise |
 |---|---|
 | `meeting/` | How does the meeting end? Classification: a robot reads two numbers and bets on four endings |
+| `shell-game/` | Train a robot to think: reinforcement learning with verifiable rewards on a game with three cups |
 | `weather-robot/` | Train your own language model: a robot that speaks six words about the weather |
