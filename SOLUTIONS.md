@@ -2,4 +2,5 @@
 
 | Exercise | Session | Exercise in Colab | Solution in Colab |
 |---|---|---|---|
+| How does the meeting end? Classification with a small network | Friday 12:00 | https://colab.research.google.com/github/eth-bmai-fs27/w2-cx-public/blob/main/meeting/meeting.ipynb | https://colab.research.google.com/github/eth-bmai-fs27/w2-cx-public/blob/main/meeting/meeting_solutions.ipynb |
 | The weather robot: train your own language model | Friday 12:00 | https://colab.research.google.com/github/eth-bmai-fs27/w2-cx-public/blob/main/weather-robot/weather_robot.ipynb | https://colab.research.google.com/github/eth-bmai-fs27/w2-cx-public/blob/main/weather-robot/weather_robot_solutions.ipynb |

@@ -7,4 +7,5 @@ The notebooks open in Google Colab from the course website: https://eth-bmai-fs2
 
 | Folder | Exercise |
 |---|---|
+| `meeting/` | How does the meeting end? Classification: a robot reads two numbers and bets on four endings |
 | `weather-robot/` | Train your own language model: a robot that speaks six words about the weather |
