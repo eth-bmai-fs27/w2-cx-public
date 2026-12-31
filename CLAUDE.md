@@ -12,6 +12,9 @@ Weekend 2 of CAS BMAI FS27, coding exercises: 26 and 27 February 2027, HG D 7.1,
   `training-llms/notebook/`, made by `BMAI-PAGE/scripts/copy-materials.sh`. The exercises need only PyTorch, matplotlib
   and, for the Titanic, pandas, which Colab has.
 - `titanic/titanic.csv`: the passenger list; the notebook loads it from this repository.
+- `stolen-recipe/`: an exercise and its solution, and the two files that both load from this repository: `hotel.py` (the hotel, the
+  loading of the LLM, the checks) and `hotel_drawing.json` (its picture). Copies from `agents/notebook/` in the private `w2-lecture-material`.
+  The notebooks load `Qwen/Qwen3-4B-Instruct-2507` from Hugging Face, 8 GB, and need Colab's T4 GPU, which they ask for themselves.
 - Exercises and their solutions lie side by side; `SOLUTIONS.md` lists both with their Colab addresses. The course
   website links the exercises, never a solution.
 
