@@ -197,7 +197,7 @@ class Hotel:
         from IPython import get_ipython
         lines = in_colours(transcript)
         paper = '<div style="flex:1 1 38%%;min-width:0;position:relative;background:#FFFDF6;border:2px solid #15191E;border-radius:10px"><div style="position:absolute;inset:0;overflow:auto;display:flex;flex-direction:column-reverse"><div style="padding:10px 14px;font:500 14px/1.4 Inter,Roboto,Arial,sans-serif">%s</div></div></div>' % lines
-        page = HTML('<div style="max-width:1180px"><div style="font:700 15px/1.5 Inter,Roboto,Arial,sans-serif;min-height:23px;margin:2px 0 6px">%s</div><div style="display:flex;gap:12px"><div style="flex:1 1 62%%;min-width:0">%s</div>%s</div></div>' % (self._headline(), self.picture(), paper if lines else ""))
+        page = HTML('<div style="max-width:1180px"><div style="font:700 15px/1.5 Inter,Roboto,Arial,sans-serif;min-height:23px;margin:2px 0 6px">%s</div><div style="display:flex;gap:12px"><div style="flex:1 1 62%%;min-width:0;max-width:730px">%s</div>%s</div></div>' % (self._headline(), self.picture(), paper if lines else ""))
         shell = get_ipython()
         cell = shell.execution_count if shell else 0
         if self._screen and self._screen[0] == cell:
