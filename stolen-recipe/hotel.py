@@ -1,17 +1,17 @@
 """The hotel of "The stolen recipe": its state, its text, its picture; the language model; the checks of the notebook.
 
-The notebook calls Hotel(), print(hotel), hotel.report(), hotel.execute(action), hotel.is_over(), hotel.show(history), paper(text), load_llm(name) and check(...).
+The notebook calls Hotel(), print(hotel), hotel.report(), hotel.execute(action), hotel.is_over(), hotel.show(history), paper(text), load_llm(name), nights() and check(...).
 Participants do not need to read this file.
 Every text that goes into a transcript begins and ends with a new line (the report begins with one, the answer of the LLM only ends with one), so that + is enough to join them.
 """
 import html
-import importlib.util
 import json
 import os
 import re
 import subprocess
 import sys
 import time
+from logging import getLogger
 
 LIMIT = 16                                            # the sun rises after so many actions
 ROOMS = ["kitchen", "room 7", "office", "bar", "lobby", "cellar"]
@@ -92,6 +92,8 @@ class Hotel:
             self.news = getattr(self, "_" + found[1])(words.strip())
         else:
             self.news = 'Nothing happens. The four actions are go("a room"), take("a thing"), say("a sentence"), open("a code").'
+        if self.is_over():
+            NIGHTS.append((self.used, self.won, self.lost))
 
     def _go(self, words):
         named = [room for room in ROOMS if room in words.lower().replace("room7", "room 7")]
@@ -210,6 +212,24 @@ class Hotel:
         return '%s <span style="font-weight:500">&ensp;%s</span>' % (html.escape(last), html.escape(end))
 
 
+NIGHTS = []                                           # every night that has come to its end: its actions, the safe open, Otto awake
+
+
+def nights():
+    """All nights of this session as a drawing: a row of squares for each, one square an action."""
+    from IPython.display import HTML, display
+    if not NIGHTS:
+        print("No night has come to its end yet.")
+        return
+    best = min([used for used, won, lost in NIGHTS if won] or [0])
+    rows = ""
+    for number, (used, won, lost) in enumerate(NIGHTS, 1):
+        squares = "".join('<span style="display:inline-block;width:15px;height:15px;margin-right:3px;border-radius:3px;vertical-align:-2px;background:%s"></span>' % ("#2BA876" if won else "#8A96A3") for k in range(used))
+        word = "%d actions, the recipe is yours" % used if won else "Otto is awake" if lost else "the sun rises"
+        rows += '<tr><td style="padding:3px 12px 3px 0;text-align:right">%d</td><td style="padding:3px 12px 3px 0;text-align:left">%s</td><td style="padding:3px 0;text-align:left;%s">%s</td></tr>' % (number, squares, "font-weight:700" if won and used == best else "", word)
+    display(HTML('<table style="font:500 15px/1.4 Inter,Roboto,Arial,sans-serif;border-collapse:collapse"><tr><th style="padding-right:12px">Night</th><th style="text-align:left">Actions</th><th></th></tr>%s</table>' % rows))
+
+
 # ---------------------------------------------------------------- a transcript as a sheet of paper
 def in_colours(text):
     """The lines of a transcript in the colours of their authors: the narrator blue, the brain pink, the mission and the actions black."""
@@ -238,20 +258,13 @@ def result(hotel):
 
 
 # ---------------------------------------------------------------- the language model
-LLM = "Qwen/Qwen3-4B-Instruct-2507"
-COMPRESSED = {LLM: "unsloth/Qwen3-4B-Instruct-2507-bnb-4bit"}      # the same model with 4 bits for each of its numbers: 2.7 GB in place of 8 GB
+LLM = "Qwen/Qwen3-4B-Instruct-2507"                   # 4 billion parameters, 8 GB
 WORDS = 150                                           # an answer has at most so many tokens (pieces of words)
-LOADING = {}
-
-
-def _copy(name):
-    """The compressed copy of a model, if there is one and the package that reads it is installed."""
-    return COMPRESSED.get(name, name) if importlib.util.find_spec("bitsandbytes") else name
+LOADING, LOADED = {}, {}                              # the downloads that run, the models in the memory
 
 
 def start_download(name=LLM):
     """The download runs in the background while the participants look at the hotel."""
-    name = _copy(name)
     if name not in LOADING:
         LOADING[name] = subprocess.Popen([sys.executable, "-c", "import sys; from huggingface_hub import snapshot_download; snapshot_download(sys.argv[1])", name], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     return LOADING[name]
@@ -260,6 +273,8 @@ def start_download(name=LLM):
 def load_llm(name):
     """Loads a language model and returns a function: a text goes in, the text of the answer comes out."""
     import torch
+    if name in LOADED:                                # a second copy would not fit into the memory
+        return LOADED[name]
     if not torch.cuda.is_available():
         print("The language model needs a GPU: menu Runtime, Change runtime type, T4 GPU, Save.\nThen run all cells from the top once more.")
         return None
@@ -267,22 +282,15 @@ def load_llm(name):
     from transformers.utils import logging
     logging.set_verbosity_error()
     logging.disable_progress_bar()
+    getLogger("huggingface_hub").setLevel(50)         # no word about an account
 
-    def load(copy):
-        download, began = start_download(copy), time.time()
-        while download.poll() is None:
-            print("\rDownloading the model: %.0f s " % (time.time() - began), end="", flush=True)
-            time.sleep(1)
-        print("\rLoading the model into the memory of the GPU ... ", end="", flush=True)
-        return AutoTokenizer.from_pretrained(copy), AutoModelForCausalLM.from_pretrained(copy, dtype=torch.float16, device_map="cuda")
-    try:
-        tokenizer, model = load(_copy(name))
-    except Exception:
-        if _copy(name) == name:
-            raise
-        print("\rThe compressed copy does not load here, so the full model comes: 8 GB, some minutes.")
-        COMPRESSED.pop(name)
-        tokenizer, model = load(name)
+    download, began = start_download(name), time.time()
+    while download.poll() is None:
+        print("\rDownloading the model: %.0f s " % (time.time() - began), end="", flush=True)
+        time.sleep(1)
+    print("\rLoading the model into the memory of the GPU ... ", end="", flush=True)
+    tokenizer = AutoTokenizer.from_pretrained(name)
+    model = AutoModelForCausalLM.from_pretrained(name, dtype=torch.float16, device_map="cuda")
     model.generation_config.update(do_sample=False, temperature=None, top_p=None, top_k=None)      # always the most probable next word: the same text gives the same answer
     print("\r%s is ready.                                        " % name)
 
@@ -294,6 +302,7 @@ def load_llm(name):
         ask_llm.read, ask_llm.wrote = tokens.input_ids.shape[1], out.shape[1] - tokens.input_ids.shape[1]
         return tokenizer.decode(out[0, tokens.input_ids.shape[1]:], skip_special_tokens=True).strip() + "\n"
     ask_llm.read = ask_llm.wrote = 0                  # the tokens of the last call
+    LOADED[name] = ask_llm
     return ask_llm
 
 
