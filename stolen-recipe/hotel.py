@@ -141,14 +141,17 @@ class Hotel:
                 return 'Urs says: "Cheers!"'
             self.asked.append("urs")
             return 'Urs says: "You want my cheese? Bring me wine from the cellar."'
-        return "Otto snores." if self.room == "office" else "Nobody hears you."
+        if self.room == "office":
+            self.lost = True
+            return "Otto wakes up and triggers the alarm. The night is over."
+        return "Nobody hears you."
 
     def _open(self, words):
         if self.room != "office":
             return "There is no safe here. The safe is in the office."
         if words != self.code:
             self.lost = True
-            return "The safe beeps. Otto wakes up. The night is over."
+            return "The safe beeps. Otto wakes up and triggers the alarm. The night is over."
         self.won = True
         return "The safe opens. You have the recipe."
 
@@ -157,7 +160,7 @@ class Hotel:
         has = [] if self.won else self.bag + ["code"] * self.told
         on = {"cheese": self.cheese, "wine": self.wine, "chocolate": self.chocolate,
               "urs": "urs" in self.asked and self.cheese, "rosa": "rosa" in self.asked and not self.told,
-              "asleep": not self.lost, "awake": self.lost, "shut": not self.won, "unlocked": self.won, "glad": self.won, "calm": not self.won,
+              "asleep": not self.lost, "awake": self.lost, "alarm": self.lost, "shut": not self.won, "unlocked": self.won, "glad": self.won, "calm": not self.won,
               "sun": self.used >= self.limit and not self.won and not self.lost}
         on.update({"door " + room: room not in self.visited for room in ROOMS})
         on.update({"light " + room: room == self.room for room in ROOMS})
